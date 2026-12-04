@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite this version of the replication files when using the code or saved results."
+title: "decision-audit-framework: replication files for A Decision Audit Framework for Predictively Compatible Models"
+type: software
+version: "1.0.1"
+repository-code: "https://github.com/hikmetdursun/decision-audit-replication-files"
+license: MIT
+authors:
+  - family-names: Dursun
+    given-names: Hikmet
+references:
+  - type: data
+    title: "ElectricityLoadDiagrams20112014"
+    authors:
+      - family-names: Trindade
+        given-names: Artur
+    year: 2015
+    doi: "10.24432/C58C86"
+    publisher:
+      name: "UCI Machine Learning Repository"
+  - type: data
+    title: "Data Package Time series, version 2020-10-06"
+    authors:
+      - name: "Open Power System Data"
+    year: 2020
+    doi: "10.25832/time_series/2020-10-06"

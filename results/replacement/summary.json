@@ -1,0 +1,8188 @@
+{
+ "description": "Prespecified evaluation of near-minimax replacement (Online Supplement S13). One entry per design cell and class radius (rho multiplies the F-region squared radius; rho = 1.0 is the primary class). Proportions and regrets are fractions; ci95 are pointwise 95% percentile intervals from panel resamples.",
+ "panels_per_condition": 800,
+ "resamples": 2000,
+ "resample_seed": 20261112,
+ "action_change_tolerance": 1e-09,
+ "conditions": {
+  "xi0.2_prodA_hidden|rho=0.5": {
+   "denominators": {
+    "expected": 800,
+    "recorded": 800,
+    "evaluable_pairs": 800,
+    "missing_pairs": 0,
+    "objective_undefined": 0
+   },
+   "failure_causes": {
+    "stage_errors": {},
+    "fit_failed": 0,
+    "class_status": {
+     "ok": 800
+    },
+    "gap_status": {
+     "near_minimax": 800
+    },
+    "primary_incomplete": 0,
+    "quarantined_primary": 0,
+    "contradicted_by_secondary": 0,
+    "capsule_floor_certificate": {
+     "produced": 800
+    }
+   },
+   "selection_source": {
+    "near_minimax": 800
+   },
+   "primary_contrast_selected_minus_plugin_policy": {
+    "n": 800,
+    "mean": 0.007440932212882627,
+    "ci95": [
+     0.006101384859228917,
+     0.008764256197784962
+    ],
+    "mc_se": 0.0006605876430909665,
+    "resamples_used": 2000
+   },
+   "true_regret_selected": {
+    "n": 800,
+    "mean": 0.02679220745747103,
+    "ci95": [
+     0.025091924608881884,
+     0.0285120145370089
+    ],
+    "mc_se": 0.0008828285180136306,
+    "resamples_used": 2000
+   },
+   "true_regret_plugin_policy": {
+    "n": 800,
+    "mean": 0.019351275244588403,
+    "ci95": [
+     0.01772573071799006,
+     0.0209077731946889
+    ],
+    "mc_se": 0.0008078030533099607,
+    "resamples_used": 2000
+   },
+   "true_regret_equal_allocation": {
+    "n": 800,
+    "mean": 0.006911369329165008,
+    "ci95": [
+     0.006911369329165008,
+     0.006911369329165008
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "model_relative_upper_bound_change": {
+    "n": 800,
+    "mean": -0.03313488006591797,
+    "ci95": [
+     -0.03502514791488647,
+     -0.031290866374969487
+    ],
+    "mc_se": 0.000931997705987556,
+    "resamples_used": 2000
+   },
+   "retention": {
+    "unconditional_selected_is_fitted_plugin": {
+     "count": 13,
+     "of": 800,
+     "share": 0.01625
+    },
+    "certified_near_minimax_and_plugin_retained": {
+     "count": 13,
+     "of": 800,
+     "share": 0.01625
+    },
+    "near_minimax_benchmark": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "retained_without_near_minimax_certificate": {
+     "count": 0,
+     "of": 800
+    },
+    "fit_failure_equal_allocation_fallback": {
+     "count": 0,
+     "of": 800
+    }
+   },
+   "class_attainability": {
+    "0.02": {
+     "unattainable": 768,
+     "unresolved": 5,
+     "attainable": 27
+    },
+    "0.05": {
+     "attainable": 581,
+     "unattainable": 208,
+     "unresolved": 11
+    },
+    "0.1": {
+     "attainable": 794,
+     "unattainable": 5,
+     "unresolved": 1
+    }
+   },
+   "plugin_state": {
+    "0.02": {
+     "challenger": 798,
+     "completed": 2
+    },
+    "0.05": {
+     "challenger": 545,
+     "completed": 253,
+     "unresolved": 2
+    },
+    "0.1": {
+     "completed": 627,
+     "challenger": 172,
+     "unresolved": 1
+    }
+   },
+   "true_coefficient_in_fitted_union": {
+    "False": 800
+   },
+   "descriptive_subsets_of_primary_contrast": {
+    "action_changed": {
+     "n": 787,
+     "mean": 0.00756384468908018,
+     "ci95": [
+      0.006216841950541859,
+      0.008919920521815748
+     ],
+     "mc_se": 0.0006706251572692779,
+     "resamples_used": 2000
+    },
+    "action_unchanged": {
+     "n": 13,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "mc_se": 0.0,
+     "resamples_used": 2000
+    },
+    "by_plugin_state_at_primary_tau": {
+     "challenger": {
+      "n": 545,
+      "mean": 0.010266341871409918,
+      "ci95": [
+       0.00836832025944384,
+       0.012092641773940715
+      ],
+      "mc_se": 0.0009252738739041157,
+      "resamples_used": 2000
+     },
+     "completed": {
+      "n": 253,
+      "mean": 0.0013870575889842842,
+      "ci95": [
+       0.0006184659644626039,
+       0.002255856639535803
+      ],
+      "mc_se": 0.00042240649273816945,
+      "resamples_used": 2000
+     },
+     "unresolved": {
+      "n": 2,
+      "mean": 0.003331940187335949,
+      "ci95": [
+       -0.0027115424053736448,
+       0.009375422780045543
+      ],
+      "mc_se": 0.006043482592709594,
+      "resamples_used": 1751
+     },
+     "unresolved_unsupported_component": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "invalid": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_plugin_audit": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_class_attainability_at_primary_tau": {
+     "attainable": {
+      "n": 581,
+      "mean": 0.0039980585485677525,
+      "ci95": [
+       0.002895765879745038,
+       0.005108344849284499
+      ],
+      "mc_se": 0.0005590744387257933,
+      "resamples_used": 2000
+     },
+     "unattainable": {
+      "n": 208,
+      "mean": 0.01722065135724857,
+      "ci95": [
+       0.01351311940201205,
+       0.020773366680871673
+      ],
+      "mc_se": 0.0018227428754336878,
+      "resamples_used": 2000
+     },
+     "unresolved": {
+      "n": 11,
+      "mean": 0.004361661025503185,
+      "ci95": [
+       -0.006611760653535581,
+       0.016363985505993172
+      ],
+      "mc_se": 0.005776076351457679,
+      "resamples_used": 2000
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_defined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_primary_record": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_true_coefficient_flag": {
+     "True": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "False": {
+      "n": 800,
+      "mean": 0.007440932212882627,
+      "ci95": [
+       0.006101384859228917,
+       0.008764256197784962
+      ],
+      "mc_se": 0.0006605876430909665,
+      "resamples_used": 2000
+     },
+     "unknown": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_reached": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    }
+   },
+   "secondary_incumbents": {
+    "far_admitted": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.05671510363163163,
+      "ci95": [
+       0.052859685203054695,
+       0.06072374939964591
+      ],
+      "mc_se": 0.0019997288347691137,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.0299228961741606,
+      "ci95": [
+       -0.03335348086365433,
+       -0.026621131310580592
+      ],
+      "mc_se": 0.0017223178268658253,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.037363828387043226,
+      "ci95": [
+       0.033886236815134065,
+       0.041018573400321466
+      ],
+      "mc_se": 0.0018859463523199517,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "challenger": 800
+      },
+      "0.05": {
+       "challenger": 751,
+       "completed": 49
+      },
+      "0.1": {
+       "challenger": 426,
+       "completed": 374
+      }
+     }
+    },
+    "perturbed": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.011074450100845862,
+      "ci95": [
+       0.010390799211322454,
+       0.011807611429775582
+      ],
+      "mc_se": 0.00036742011531238695,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": 0.01571775735662517,
+      "ci95": [
+       0.014038821235300026,
+       0.017297599562846676
+      ],
+      "mc_se": 0.0008326160985348149,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": -0.00827682514374254,
+      "ci95": [
+       -0.00955796309108892,
+       -0.006947064154220893
+      ],
+      "mc_se": 0.0006596189178983001,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "challenger": 800
+      },
+      "0.05": {
+       "challenger": 706,
+       "completed": 94
+      },
+      "0.1": {
+       "challenger": 327,
+       "completed": 473
+      }
+     }
+    }
+   }
+  },
+  "xi0.2_prodA_hidden|rho=1.0": {
+   "denominators": {
+    "expected": 800,
+    "recorded": 800,
+    "evaluable_pairs": 800,
+    "missing_pairs": 0,
+    "objective_undefined": 0
+   },
+   "failure_causes": {
+    "stage_errors": {},
+    "fit_failed": 0,
+    "class_status": {
+     "ok": 800
+    },
+    "gap_status": {
+     "near_minimax": 800
+    },
+    "primary_incomplete": 0,
+    "quarantined_primary": 0,
+    "contradicted_by_secondary": 0,
+    "capsule_floor_certificate": {
+     "produced": 800
+    }
+   },
+   "selection_source": {
+    "near_minimax": 800
+   },
+   "primary_contrast_selected_minus_plugin_policy": {
+    "n": 800,
+    "mean": 0.008382860763740554,
+    "ci95": [
+     0.0070277815055772306,
+     0.009702128575863962
+    ],
+    "mc_se": 0.0006676853954640749,
+    "resamples_used": 2000
+   },
+   "true_regret_selected": {
+    "n": 800,
+    "mean": 0.027734136008328955,
+    "ci95": [
+     0.026081196431974485,
+     0.029403270682114287
+    ],
+    "mc_se": 0.0008587876005970614,
+    "resamples_used": 2000
+   },
+   "true_regret_plugin_policy": {
+    "n": 800,
+    "mean": 0.019351275244588403,
+    "ci95": [
+     0.01772573071799006,
+     0.0209077731946889
+    ],
+    "mc_se": 0.0008078030533099607,
+    "resamples_used": 2000
+   },
+   "true_regret_equal_allocation": {
+    "n": 800,
+    "mean": 0.006911369329165008,
+    "ci95": [
+     0.006911369329165008,
+     0.006911369329165008
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "model_relative_upper_bound_change": {
+    "n": 800,
+    "mean": -0.040771160125732425,
+    "ci95": [
+     -0.04290168356895447,
+     -0.038659132242202764
+    ],
+    "mc_se": 0.0010607575325613677,
+    "resamples_used": 2000
+   },
+   "retention": {
+    "unconditional_selected_is_fitted_plugin": {
+     "count": 8,
+     "of": 800,
+     "share": 0.01
+    },
+    "certified_near_minimax_and_plugin_retained": {
+     "count": 8,
+     "of": 800,
+     "share": 0.01
+    },
+    "near_minimax_benchmark": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "retained_without_near_minimax_certificate": {
+     "count": 0,
+     "of": 800
+    },
+    "fit_failure_equal_allocation_fallback": {
+     "count": 0,
+     "of": 800
+    }
+   },
+   "class_attainability": {
+    "0.02": {
+     "unattainable": 800
+    },
+    "0.05": {
+     "unattainable": 583,
+     "attainable": 204,
+     "unresolved": 13
+    },
+    "0.1": {
+     "attainable": 755,
+     "unattainable": 44,
+     "unresolved": 1
+    }
+   },
+   "plugin_state": {
+    "0.02": {
+     "challenger": 800
+    },
+    "0.05": {
+     "challenger": 751,
+     "completed": 49
+    },
+    "0.1": {
+     "completed": 429,
+     "challenger": 371
+    }
+   },
+   "true_coefficient_in_fitted_union": {
+    "False": 800
+   },
+   "descriptive_subsets_of_primary_contrast": {
+    "action_changed": {
+     "n": 792,
+     "mean": 0.008467536124990458,
+     "ci95": [
+      0.007105156880342273,
+      0.009825325661868622
+     ],
+     "mc_se": 0.0006737616220460851,
+     "resamples_used": 2000
+    },
+    "action_unchanged": {
+     "n": 8,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "mc_se": 0.0,
+     "resamples_used": 1999
+    },
+    "by_plugin_state_at_primary_tau": {
+     "challenger": {
+      "n": 751,
+      "mean": 0.008943669280679701,
+      "ci95": [
+       0.0075145484542108384,
+       0.010307401320724262
+      ],
+      "mc_se": 0.000705411972378076,
+      "resamples_used": 2000
+     },
+     "completed": {
+      "n": 49,
+      "mean": -0.00021238813873496025,
+      "ci95": [
+       -0.0014205717103340705,
+       0.0009640825506205368
+      ],
+      "mc_se": 0.0005922335080471997,
+      "resamples_used": 2000
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved_unsupported_component": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "invalid": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_plugin_audit": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_class_attainability_at_primary_tau": {
+     "attainable": {
+      "n": 204,
+      "mean": 0.0023303402254807475,
+      "ci95": [
+       0.0012092168665305515,
+       0.003444583177037443
+      ],
+      "mc_se": 0.0005780300269683629,
+      "resamples_used": 2000
+     },
+     "unattainable": {
+      "n": 583,
+      "mean": 0.010756651339174274,
+      "ci95": [
+       0.009091791062774494,
+       0.012452056989933716
+      ],
+      "mc_se": 0.0008560379494133006,
+      "resamples_used": 2000
+     },
+     "unresolved": {
+      "n": 13,
+      "mean": -0.0030945019803255225,
+      "ci95": [
+       -0.021470750126368503,
+       0.009942338726886194
+      ],
+      "mc_se": 0.00800910275143589,
+      "resamples_used": 2000
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_defined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_primary_record": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_true_coefficient_flag": {
+     "True": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "False": {
+      "n": 800,
+      "mean": 0.008382860763740554,
+      "ci95": [
+       0.0070277815055772306,
+       0.009702128575863962
+      ],
+      "mc_se": 0.0006676853954640749,
+      "resamples_used": 2000
+     },
+     "unknown": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_reached": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    }
+   },
+   "secondary_incumbents": {
+    "far_admitted": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.07536251907810185,
+      "ci95": [
+       0.07092821154821784,
+       0.07978278342808685
+      ],
+      "mc_se": 0.002271625314889639,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.047628383069772885,
+      "ci95": [
+       -0.051581371195432754,
+       -0.04361387112270168
+      ],
+      "mc_se": 0.0020458647987472724,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.05601124383351344,
+      "ci95": [
+       0.05177759293878522,
+       0.060073893967494754
+      ],
+      "mc_se": 0.0021610113388146374,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "challenger": 800
+      },
+      "0.05": {
+       "challenger": 800
+      },
+      "0.1": {
+       "challenger": 725,
+       "completed": 75
+      }
+     }
+    },
+    "perturbed": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.011074450100845862,
+      "ci95": [
+       0.010390799211322454,
+       0.011807611429775582
+      ],
+      "mc_se": 0.00036742011531238695,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": 0.016659685907483096,
+      "ci95": [
+       0.01503090013774235,
+       0.018233322357768953
+      ],
+      "mc_se": 0.0008183831158537024,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": -0.00827682514374254,
+      "ci95": [
+       -0.00955796309108892,
+       -0.006947064154220893
+      ],
+      "mc_se": 0.0006596189178983001,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "challenger": 800
+      },
+      "0.05": {
+       "challenger": 798,
+       "completed": 2
+      },
+      "0.1": {
+       "challenger": 530,
+       "completed": 269,
+       "unresolved": 1
+      }
+     }
+    }
+   }
+  },
+  "xi0.2_prodA_hidden|rho=2.0": {
+   "denominators": {
+    "expected": 800,
+    "recorded": 800,
+    "evaluable_pairs": 800,
+    "missing_pairs": 0,
+    "objective_undefined": 0
+   },
+   "failure_causes": {
+    "stage_errors": {},
+    "fit_failed": 0,
+    "class_status": {
+     "ok": 800
+    },
+    "gap_status": {
+     "near_minimax": 800
+    },
+    "primary_incomplete": 0,
+    "quarantined_primary": 0,
+    "contradicted_by_secondary": 0,
+    "capsule_floor_certificate": {
+     "produced": 800
+    }
+   },
+   "selection_source": {
+    "near_minimax": 800
+   },
+   "primary_contrast_selected_minus_plugin_policy": {
+    "n": 800,
+    "mean": 0.008248711396987766,
+    "ci95": [
+     0.0069012141170019135,
+     0.009598193953797829
+    ],
+    "mc_se": 0.0006696343916024669,
+    "resamples_used": 2000
+   },
+   "true_regret_selected": {
+    "n": 800,
+    "mean": 0.027599986641576174,
+    "ci95": [
+     0.026085554979264753,
+     0.02914375871139905
+    ],
+    "mc_se": 0.000804495966318436,
+    "resamples_used": 2000
+   },
+   "true_regret_plugin_policy": {
+    "n": 800,
+    "mean": 0.019351275244588403,
+    "ci95": [
+     0.01772573071799006,
+     0.0209077731946889
+    ],
+    "mc_se": 0.0008078030533099607,
+    "resamples_used": 2000
+   },
+   "true_regret_equal_allocation": {
+    "n": 800,
+    "mean": 0.006911369329165008,
+    "ci95": [
+     0.006911369329165008,
+     0.006911369329165008
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "model_relative_upper_bound_change": {
+    "n": 800,
+    "mean": -0.04953977584838867,
+    "ci95": [
+     -0.05185891032218933,
+     -0.04721521997451782
+    ],
+    "mc_se": 0.001199209753598164,
+    "resamples_used": 2000
+   },
+   "retention": {
+    "unconditional_selected_is_fitted_plugin": {
+     "count": 5,
+     "of": 800,
+     "share": 0.00625
+    },
+    "certified_near_minimax_and_plugin_retained": {
+     "count": 5,
+     "of": 800,
+     "share": 0.00625
+    },
+    "near_minimax_benchmark": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "retained_without_near_minimax_certificate": {
+     "count": 0,
+     "of": 800
+    },
+    "fit_failure_equal_allocation_fallback": {
+     "count": 0,
+     "of": 800
+    }
+   },
+   "class_attainability": {
+    "0.02": {
+     "unattainable": 800
+    },
+    "0.05": {
+     "unattainable": 797,
+     "attainable": 2,
+     "unresolved": 1
+    },
+    "0.1": {
+     "unattainable": 390,
+     "attainable": 397,
+     "unresolved": 13
+    }
+   },
+   "plugin_state": {
+    "0.02": {
+     "challenger": 800
+    },
+    "0.05": {
+     "challenger": 799,
+     "completed": 1
+    },
+    "0.1": {
+     "challenger": 667,
+     "completed": 133
+    }
+   },
+   "true_coefficient_in_fitted_union": {
+    "False": 800
+   },
+   "descriptive_subsets_of_primary_contrast": {
+    "action_changed": {
+     "n": 795,
+     "mean": 0.008300590085019136,
+     "ci95": [
+      0.006927842916649961,
+      0.009660189680204177
+     ],
+     "mc_se": 0.0006734460353463456,
+     "resamples_used": 2000
+    },
+    "action_unchanged": {
+     "n": 5,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "mc_se": 0.0,
+     "resamples_used": 1990
+    },
+    "by_plugin_state_at_primary_tau": {
+     "challenger": {
+      "n": 799,
+      "mean": 0.008258575985955354,
+      "ci95": [
+       0.006913654030246107,
+       0.009608039390633082
+      ],
+      "mc_se": 0.0006704002532444197,
+      "resamples_used": 2000
+     },
+     "completed": {
+      "n": 1,
+      "mean": 0.00036690481188582824
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved_unsupported_component": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "invalid": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_plugin_audit": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_class_attainability_at_primary_tau": {
+     "attainable": {
+      "n": 2,
+      "mean": 0.0002256213392175916,
+      "ci95": [
+       8.433786654935498e-05,
+       0.00036690481188582824
+      ],
+      "mc_se": 0.00014128347266823663,
+      "resamples_used": 1730
+     },
+     "unattainable": {
+      "n": 797,
+      "mean": 0.008273036656281747,
+      "ci95": [
+       0.006920099089243772,
+       0.009627517636068393
+      ],
+      "mc_se": 0.0006719918945230827,
+      "resamples_used": 2000
+     },
+     "unresolved": {
+      "n": 1,
+      "mean": 0.004907659855225773
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_defined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_primary_record": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_true_coefficient_flag": {
+     "True": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "False": {
+      "n": 800,
+      "mean": 0.008248711396987766,
+      "ci95": [
+       0.0069012141170019135,
+       0.009598193953797829
+      ],
+      "mc_se": 0.0006696343916024669,
+      "resamples_used": 2000
+     },
+     "unknown": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_reached": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    }
+   },
+   "secondary_incumbents": {
+    "far_admitted": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.10780193015090664,
+      "ci95": [
+       0.10269048741586884,
+       0.11280839653214905
+      ],
+      "mc_se": 0.0025831276941831608,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.08020194350933046,
+      "ci95": [
+       -0.08513717383760291,
+       -0.07539279561740206
+      ],
+      "mc_se": 0.0024563616679690137,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.08845065490631823,
+      "ci95": [
+       0.08358351202394541,
+       0.09335640175779238
+      ],
+      "mc_se": 0.002505525522773833,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "challenger": 800
+      },
+      "0.05": {
+       "challenger": 800
+      },
+      "0.1": {
+       "challenger": 800
+      }
+     }
+    },
+    "perturbed": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.011074450100845862,
+      "ci95": [
+       0.010390799211322454,
+       0.011807611429775582
+      ],
+      "mc_se": 0.00036742011531238695,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": 0.01652553654073031,
+      "ci95": [
+       0.014994082257414663,
+       0.01805093882312849
+      ],
+      "mc_se": 0.0007743171259133687,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": -0.00827682514374254,
+      "ci95": [
+       -0.00955796309108892,
+       -0.006947064154220893
+      ],
+      "mc_se": 0.0006596189178983001,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "challenger": 800
+      },
+      "0.05": {
+       "challenger": 800
+      },
+      "0.1": {
+       "challenger": 761,
+       "completed": 39
+      }
+     }
+    }
+   }
+  },
+  "xi0.2_prodA_oracle|rho=0.5": {
+   "denominators": {
+    "expected": 800,
+    "recorded": 800,
+    "evaluable_pairs": 800,
+    "missing_pairs": 0,
+    "objective_undefined": 0
+   },
+   "failure_causes": {
+    "stage_errors": {},
+    "fit_failed": 0,
+    "class_status": {
+     "ok": 800
+    },
+    "gap_status": {
+     "near_minimax": 800
+    },
+    "primary_incomplete": 0,
+    "quarantined_primary": 0,
+    "contradicted_by_secondary": 0,
+    "capsule_floor_certificate": {
+     "produced": 800
+    }
+   },
+   "selection_source": {
+    "near_minimax": 800
+   },
+   "primary_contrast_selected_minus_plugin_policy": {
+    "n": 800,
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "true_regret_selected": {
+    "n": 800,
+    "mean": 0.000515382021580492,
+    "ci95": [
+     0.0004809841149774849,
+     0.0005511482284140935
+    ],
+    "mc_se": 1.8640044693146703e-05,
+    "resamples_used": 2000
+   },
+   "true_regret_plugin_policy": {
+    "n": 800,
+    "mean": 0.000515382021580492,
+    "ci95": [
+     0.0004809841149774849,
+     0.0005511482284140935
+    ],
+    "mc_se": 1.8640044693146703e-05,
+    "resamples_used": 2000
+   },
+   "true_regret_equal_allocation": {
+    "n": 800,
+    "mean": 0.006911369329165008,
+    "ci95": [
+     0.006911369329165008,
+     0.006911369329165008
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "model_relative_upper_bound_change": {
+    "n": 800,
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "retention": {
+    "unconditional_selected_is_fitted_plugin": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "certified_near_minimax_and_plugin_retained": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "near_minimax_benchmark": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "retained_without_near_minimax_certificate": {
+     "count": 0,
+     "of": 800
+    },
+    "fit_failure_equal_allocation_fallback": {
+     "count": 0,
+     "of": 800
+    }
+   },
+   "class_attainability": {
+    "0.02": {
+     "attainable": 800
+    },
+    "0.05": {
+     "attainable": 800
+    },
+    "0.1": {
+     "attainable": 800
+    }
+   },
+   "plugin_state": {
+    "0.02": {
+     "completed": 800
+    },
+    "0.05": {
+     "completed": 800
+    },
+    "0.1": {
+     "completed": 800
+    }
+   },
+   "true_coefficient_in_fitted_union": {
+    "True": 651,
+    "False": 149
+   },
+   "descriptive_subsets_of_primary_contrast": {
+    "action_changed": {
+     "n": 0,
+     "estimate": "not estimable"
+    },
+    "action_unchanged": {
+     "n": 800,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "mc_se": 0.0,
+     "resamples_used": 2000
+    },
+    "by_plugin_state_at_primary_tau": {
+     "challenger": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "completed": {
+      "n": 800,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved_unsupported_component": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "invalid": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_plugin_audit": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_class_attainability_at_primary_tau": {
+     "attainable": {
+      "n": 800,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "unattainable": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_defined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_primary_record": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_true_coefficient_flag": {
+     "True": {
+      "n": 651,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "False": {
+      "n": 149,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "unknown": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_reached": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    }
+   },
+   "secondary_incumbents": {
+    "far_admitted": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.001622235871835992,
+      "ci95": [
+       0.0015424089995556669,
+       0.0017051180137112093
+      ],
+      "mc_se": 4.2294621572151875e-05,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.0011068538502555,
+      "ci95": [
+       -0.0011835893987763816,
+       -0.0010314800261511945
+      ],
+      "mc_se": 3.838519783013018e-05,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.0011068538502555,
+      "ci95": [
+       0.0010314800261511945,
+       0.0011835893987763814
+      ],
+      "mc_se": 3.838519783013018e-05,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "completed": 800
+      },
+      "0.05": {
+       "completed": 800
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    },
+    "perturbed": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.011995097889105267,
+      "ci95": [
+       0.01176556719148162,
+       0.01223693980825807
+      ],
+      "mc_se": 0.00012123079443969993,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.011479715867524774,
+      "ci95": [
+       -0.011726356624693422,
+       -0.011254179260352383
+      ],
+      "mc_se": 0.0001219126433142569,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.011479715867524774,
+      "ci95": [
+       0.011254179260352383,
+       0.011726356624693422
+      ],
+      "mc_se": 0.0001219126433142569,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "completed": 411,
+       "unresolved": 26,
+       "challenger": 363
+      },
+      "0.05": {
+       "completed": 800
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    }
+   }
+  },
+  "xi0.2_prodA_oracle|rho=1.0": {
+   "denominators": {
+    "expected": 800,
+    "recorded": 800,
+    "evaluable_pairs": 800,
+    "missing_pairs": 0,
+    "objective_undefined": 0
+   },
+   "failure_causes": {
+    "stage_errors": {},
+    "fit_failed": 0,
+    "class_status": {
+     "ok": 800
+    },
+    "gap_status": {
+     "near_minimax": 800
+    },
+    "primary_incomplete": 0,
+    "quarantined_primary": 0,
+    "contradicted_by_secondary": 0,
+    "capsule_floor_certificate": {
+     "produced": 800
+    }
+   },
+   "selection_source": {
+    "near_minimax": 800
+   },
+   "primary_contrast_selected_minus_plugin_policy": {
+    "n": 800,
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "true_regret_selected": {
+    "n": 800,
+    "mean": 0.000515382021580492,
+    "ci95": [
+     0.0004809841149774849,
+     0.0005511482284140935
+    ],
+    "mc_se": 1.8640044693146703e-05,
+    "resamples_used": 2000
+   },
+   "true_regret_plugin_policy": {
+    "n": 800,
+    "mean": 0.000515382021580492,
+    "ci95": [
+     0.0004809841149774849,
+     0.0005511482284140935
+    ],
+    "mc_se": 1.8640044693146703e-05,
+    "resamples_used": 2000
+   },
+   "true_regret_equal_allocation": {
+    "n": 800,
+    "mean": 0.006911369329165008,
+    "ci95": [
+     0.006911369329165008,
+     0.006911369329165008
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "model_relative_upper_bound_change": {
+    "n": 800,
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "retention": {
+    "unconditional_selected_is_fitted_plugin": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "certified_near_minimax_and_plugin_retained": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "near_minimax_benchmark": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "retained_without_near_minimax_certificate": {
+     "count": 0,
+     "of": 800
+    },
+    "fit_failure_equal_allocation_fallback": {
+     "count": 0,
+     "of": 800
+    }
+   },
+   "class_attainability": {
+    "0.02": {
+     "attainable": 800
+    },
+    "0.05": {
+     "attainable": 800
+    },
+    "0.1": {
+     "attainable": 800
+    }
+   },
+   "plugin_state": {
+    "0.02": {
+     "completed": 800
+    },
+    "0.05": {
+     "completed": 800
+    },
+    "0.1": {
+     "completed": 800
+    }
+   },
+   "true_coefficient_in_fitted_union": {
+    "True": 780,
+    "False": 20
+   },
+   "descriptive_subsets_of_primary_contrast": {
+    "action_changed": {
+     "n": 0,
+     "estimate": "not estimable"
+    },
+    "action_unchanged": {
+     "n": 800,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "mc_se": 0.0,
+     "resamples_used": 2000
+    },
+    "by_plugin_state_at_primary_tau": {
+     "challenger": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "completed": {
+      "n": 800,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved_unsupported_component": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "invalid": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_plugin_audit": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_class_attainability_at_primary_tau": {
+     "attainable": {
+      "n": 800,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "unattainable": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_defined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_primary_record": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_true_coefficient_flag": {
+     "True": {
+      "n": 780,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "False": {
+      "n": 20,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "unknown": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_reached": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    }
+   },
+   "secondary_incumbents": {
+    "far_admitted": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.0027191926696575903,
+      "ci95": [
+       0.0026063008467181593,
+       0.002835291563107017
+      ],
+      "mc_se": 5.8047627849918345e-05,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.002203810648077098,
+      "ci95": [
+       -0.002315629186529201,
+       -0.002093256203990713
+      ],
+      "mc_se": 5.509989713108375e-05,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.002203810648077098,
+      "ci95": [
+       0.002093256203990713,
+       0.002315629186529201
+      ],
+      "mc_se": 5.509989713108375e-05,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "completed": 800
+      },
+      "0.05": {
+       "completed": 800
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    },
+    "perturbed": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.011995097889105267,
+      "ci95": [
+       0.01176556719148162,
+       0.01223693980825807
+      ],
+      "mc_se": 0.00012123079443969993,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.011479715867524774,
+      "ci95": [
+       -0.011726356624693422,
+       -0.011254179260352383
+      ],
+      "mc_se": 0.0001219126433142569,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.011479715867524774,
+      "ci95": [
+       0.011254179260352383,
+       0.011726356624693422
+      ],
+      "mc_se": 0.0001219126433142569,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "challenger": 800
+      },
+      "0.05": {
+       "completed": 800
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    }
+   }
+  },
+  "xi0.2_prodA_oracle|rho=2.0": {
+   "denominators": {
+    "expected": 800,
+    "recorded": 800,
+    "evaluable_pairs": 800,
+    "missing_pairs": 0,
+    "objective_undefined": 0
+   },
+   "failure_causes": {
+    "stage_errors": {},
+    "fit_failed": 0,
+    "class_status": {
+     "ok": 800
+    },
+    "gap_status": {
+     "near_minimax": 800
+    },
+    "primary_incomplete": 0,
+    "quarantined_primary": 0,
+    "contradicted_by_secondary": 0,
+    "capsule_floor_certificate": {
+     "produced": 800
+    }
+   },
+   "selection_source": {
+    "near_minimax": 800
+   },
+   "primary_contrast_selected_minus_plugin_policy": {
+    "n": 800,
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "true_regret_selected": {
+    "n": 800,
+    "mean": 0.000515382021580492,
+    "ci95": [
+     0.0004809841149774849,
+     0.0005511482284140935
+    ],
+    "mc_se": 1.8640044693146703e-05,
+    "resamples_used": 2000
+   },
+   "true_regret_plugin_policy": {
+    "n": 800,
+    "mean": 0.000515382021580492,
+    "ci95": [
+     0.0004809841149774849,
+     0.0005511482284140935
+    ],
+    "mc_se": 1.8640044693146703e-05,
+    "resamples_used": 2000
+   },
+   "true_regret_equal_allocation": {
+    "n": 800,
+    "mean": 0.006911369329165008,
+    "ci95": [
+     0.006911369329165008,
+     0.006911369329165008
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "model_relative_upper_bound_change": {
+    "n": 800,
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "retention": {
+    "unconditional_selected_is_fitted_plugin": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "certified_near_minimax_and_plugin_retained": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "near_minimax_benchmark": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "retained_without_near_minimax_certificate": {
+     "count": 0,
+     "of": 800
+    },
+    "fit_failure_equal_allocation_fallback": {
+     "count": 0,
+     "of": 800
+    }
+   },
+   "class_attainability": {
+    "0.02": {
+     "attainable": 800
+    },
+    "0.05": {
+     "attainable": 800
+    },
+    "0.1": {
+     "attainable": 800
+    }
+   },
+   "plugin_state": {
+    "0.02": {
+     "completed": 800
+    },
+    "0.05": {
+     "completed": 800
+    },
+    "0.1": {
+     "completed": 800
+    }
+   },
+   "true_coefficient_in_fitted_union": {
+    "True": 798,
+    "False": 2
+   },
+   "descriptive_subsets_of_primary_contrast": {
+    "action_changed": {
+     "n": 0,
+     "estimate": "not estimable"
+    },
+    "action_unchanged": {
+     "n": 800,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "mc_se": 0.0,
+     "resamples_used": 2000
+    },
+    "by_plugin_state_at_primary_tau": {
+     "challenger": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "completed": {
+      "n": 800,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved_unsupported_component": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "invalid": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_plugin_audit": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_class_attainability_at_primary_tau": {
+     "attainable": {
+      "n": 800,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "unattainable": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_defined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_primary_record": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_true_coefficient_flag": {
+     "True": {
+      "n": 798,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "False": {
+      "n": 2,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 1745
+     },
+     "unknown": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_reached": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    }
+   },
+   "secondary_incumbents": {
+    "far_admitted": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.004961029762497197,
+      "ci95": [
+       0.004798867562426658,
+       0.005121748619018643
+      ],
+      "mc_se": 8.252504144478891e-05,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.004445647740916705,
+      "ci95": [
+       -0.004606623295918931,
+       -0.00428525029029602
+      ],
+      "mc_se": 7.996884112287144e-05,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.004445647740916705,
+      "ci95": [
+       0.004285250290296019,
+       0.004606623295918931
+      ],
+      "mc_se": 7.996884112287144e-05,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "completed": 770,
+       "challenger": 26,
+       "unresolved": 4
+      },
+      "0.05": {
+       "completed": 800
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    },
+    "perturbed": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.011995097889105267,
+      "ci95": [
+       0.01176556719148162,
+       0.01223693980825807
+      ],
+      "mc_se": 0.00012123079443969993,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.011479715867524774,
+      "ci95": [
+       -0.011726356624693422,
+       -0.011254179260352383
+      ],
+      "mc_se": 0.0001219126433142569,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.011479715867524774,
+      "ci95": [
+       0.011254179260352383,
+       0.011726356624693422
+      ],
+      "mc_se": 0.0001219126433142569,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "challenger": 800
+      },
+      "0.05": {
+       "completed": 800
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    }
+   }
+  },
+  "xi0.2_prodB_hidden|rho=0.5": {
+   "denominators": {
+    "expected": 800,
+    "recorded": 800,
+    "evaluable_pairs": 800,
+    "missing_pairs": 0,
+    "objective_undefined": 0
+   },
+   "failure_causes": {
+    "stage_errors": {},
+    "fit_failed": 0,
+    "class_status": {
+     "ok": 800
+    },
+    "gap_status": {
+     "near_minimax": 800
+    },
+    "primary_incomplete": 0,
+    "quarantined_primary": 0,
+    "contradicted_by_secondary": 0,
+    "capsule_floor_certificate": {
+     "produced": 800
+    }
+   },
+   "selection_source": {
+    "near_minimax": 800
+   },
+   "primary_contrast_selected_minus_plugin_policy": {
+    "n": 800,
+    "mean": 0.00904677218736191,
+    "ci95": [
+     0.006918631611615947,
+     0.011207353584479413
+    ],
+    "mc_se": 0.0011141751113232456,
+    "resamples_used": 2000
+   },
+   "true_regret_selected": {
+    "n": 800,
+    "mean": 0.07874309199861443,
+    "ci95": [
+     0.07513155216849056,
+     0.08212226081393599
+    ],
+    "mc_se": 0.0017739317064102125,
+    "resamples_used": 2000
+   },
+   "true_regret_plugin_policy": {
+    "n": 800,
+    "mean": 0.06969631981125252,
+    "ci95": [
+     0.0665950774732372,
+     0.07245848116405008
+    ],
+    "mc_se": 0.0014986158494237189,
+    "resamples_used": 2000
+   },
+   "true_regret_equal_allocation": {
+    "n": 800,
+    "mean": 0.10552417153957422,
+    "ci95": [
+     0.10552417153957422,
+     0.10552417153957422
+    ],
+    "mc_se": 1.4728825194429938e-18,
+    "resamples_used": 2000
+   },
+   "model_relative_upper_bound_change": {
+    "n": 800,
+    "mean": -0.03317358016967773,
+    "ci95": [
+     -0.035067970991134643,
+     -0.031243794918060303
+    ],
+    "mc_se": 0.0009474133362175958,
+    "resamples_used": 2000
+   },
+   "retention": {
+    "unconditional_selected_is_fitted_plugin": {
+     "count": 12,
+     "of": 800,
+     "share": 0.015
+    },
+    "certified_near_minimax_and_plugin_retained": {
+     "count": 12,
+     "of": 800,
+     "share": 0.015
+    },
+    "near_minimax_benchmark": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "retained_without_near_minimax_certificate": {
+     "count": 0,
+     "of": 800
+    },
+    "fit_failure_equal_allocation_fallback": {
+     "count": 0,
+     "of": 800
+    }
+   },
+   "class_attainability": {
+    "0.02": {
+     "unattainable": 766,
+     "unresolved": 7,
+     "attainable": 27
+    },
+    "0.05": {
+     "attainable": 592,
+     "unattainable": 197,
+     "unresolved": 11
+    },
+    "0.1": {
+     "attainable": 795,
+     "unattainable": 5
+    }
+   },
+   "plugin_state": {
+    "0.02": {
+     "challenger": 795,
+     "completed": 5
+    },
+    "0.05": {
+     "challenger": 544,
+     "completed": 255,
+     "unresolved": 1
+    },
+    "0.1": {
+     "completed": 623,
+     "challenger": 176,
+     "unresolved": 1
+    }
+   },
+   "true_coefficient_in_fitted_union": {
+    "False": 800
+   },
+   "descriptive_subsets_of_primary_contrast": {
+    "action_changed": {
+     "n": 788,
+     "mean": 0.009184540291737979,
+     "ci95": [
+      0.0070247354561640656,
+      0.011363342895287698
+     ],
+     "mc_se": 0.0011304421114815503,
+     "resamples_used": 2000
+    },
+    "action_unchanged": {
+     "n": 12,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "mc_se": 0.0,
+     "resamples_used": 2000
+    },
+    "by_plugin_state_at_primary_tau": {
+     "challenger": {
+      "n": 544,
+      "mean": 0.012801842236163612,
+      "ci95": [
+       0.009742026699616047,
+       0.015846963045229978
+      ],
+      "mc_se": 0.001566442858123158,
+      "resamples_used": 2000
+     },
+     "completed": {
+      "n": 255,
+      "mean": 0.0009904603517311324,
+      "ci95": [
+       -0.0007078228765710497,
+       0.0025759270596841513
+      ],
+      "mc_se": 0.0008272239145708354,
+      "resamples_used": 2000
+     },
+     "unresolved": {
+      "n": 1,
+      "mean": 0.020648183725084035
+     },
+     "unresolved_unsupported_component": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "invalid": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_plugin_audit": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_class_attainability_at_primary_tau": {
+     "attainable": {
+      "n": 592,
+      "mean": 0.004918821081259632,
+      "ci95": [
+       0.003136112640403399,
+       0.006591927037537332
+      ],
+      "mc_se": 0.0009141986527879856,
+      "resamples_used": 2000
+     },
+     "unattainable": {
+      "n": 197,
+      "mean": 0.022173834198476093,
+      "ci95": [
+       0.015550764999749304,
+       0.02860462919084519
+      ],
+      "mc_se": 0.0033799257928922083,
+      "resamples_used": 2000
+     },
+     "unresolved": {
+      "n": 11,
+      "mean": -0.003888151574178723,
+      "ci95": [
+       -0.02382941416410485,
+       0.0201803014380374
+      ],
+      "mc_se": 0.011326016617579081,
+      "resamples_used": 2000
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_defined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_primary_record": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_true_coefficient_flag": {
+     "True": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "False": {
+      "n": 800,
+      "mean": 0.00904677218736191,
+      "ci95": [
+       0.006918631611615947,
+       0.011207353584479413
+      ],
+      "mc_se": 0.0011141751113232456,
+      "resamples_used": 2000
+     },
+     "unknown": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_reached": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    }
+   },
+   "secondary_incumbents": {
+    "far_admitted": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.10545217330814592,
+      "ci95": [
+       0.09904364289939532,
+       0.11211566902732346
+      ],
+      "mc_se": 0.0032647377711858888,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.026709081309531504,
+      "ci95": [
+       -0.031869847259389655,
+       -0.021537429749523128
+      ],
+      "mc_se": 0.0025989641992674993,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.03575585349689341,
+      "ci95": [
+       0.030262293530332246,
+       0.041408829841078125
+      ],
+      "mc_se": 0.0029259198603748793,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "challenger": 800
+      },
+      "0.05": {
+       "challenger": 751,
+       "completed": 48,
+       "unresolved": 1
+      },
+      "0.1": {
+       "challenger": 438,
+       "completed": 362
+      }
+     }
+    },
+    "perturbed": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.09461698587310804,
+      "ci95": [
+       0.09235739191578136,
+       0.09674572489078809
+      ],
+      "mc_se": 0.0011043744846830942,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.015873893874493623,
+      "ci95": [
+       -0.018846167240015102,
+       -0.012744390221459467
+      ],
+      "mc_se": 0.0015624522435926428,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.02492066606185553,
+      "ci95": [
+       0.022559958860348717,
+       0.02731686963814702
+      ],
+      "mc_se": 0.0011951430645128712,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "challenger": 800
+      },
+      "0.05": {
+       "challenger": 718,
+       "completed": 82
+      },
+      "0.1": {
+       "challenger": 291,
+       "completed": 509
+      }
+     }
+    }
+   }
+  },
+  "xi0.2_prodB_hidden|rho=1.0": {
+   "denominators": {
+    "expected": 800,
+    "recorded": 800,
+    "evaluable_pairs": 800,
+    "missing_pairs": 0,
+    "objective_undefined": 0
+   },
+   "failure_causes": {
+    "stage_errors": {},
+    "fit_failed": 0,
+    "class_status": {
+     "ok": 800
+    },
+    "gap_status": {
+     "near_minimax": 800
+    },
+    "primary_incomplete": 0,
+    "quarantined_primary": 0,
+    "contradicted_by_secondary": 0,
+    "capsule_floor_certificate": {
+     "produced": 800
+    }
+   },
+   "selection_source": {
+    "near_minimax": 800
+   },
+   "primary_contrast_selected_minus_plugin_policy": {
+    "n": 800,
+    "mean": 0.011046076711855656,
+    "ci95": [
+     0.008749938936805302,
+     0.01328610297346424
+    ],
+    "mc_se": 0.0011758626640344628,
+    "resamples_used": 2000
+   },
+   "true_regret_selected": {
+    "n": 800,
+    "mean": 0.08074239652310819,
+    "ci95": [
+     0.07706756118602413,
+     0.08421319367448256
+    ],
+    "mc_se": 0.0018175599255514424,
+    "resamples_used": 2000
+   },
+   "true_regret_plugin_policy": {
+    "n": 800,
+    "mean": 0.06969631981125252,
+    "ci95": [
+     0.0665950774732372,
+     0.07245848116405008
+    ],
+    "mc_se": 0.0014986158494237189,
+    "resamples_used": 2000
+   },
+   "true_regret_equal_allocation": {
+    "n": 800,
+    "mean": 0.10552417153957422,
+    "ci95": [
+     0.10552417153957422,
+     0.10552417153957422
+    ],
+    "mc_se": 1.4728825194429938e-18,
+    "resamples_used": 2000
+   },
+   "model_relative_upper_bound_change": {
+    "n": 800,
+    "mean": -0.04104893684387207,
+    "ci95": [
+     -0.04315745878219605,
+     -0.03885729384422302
+    ],
+    "mc_se": 0.0010945776094826007,
+    "resamples_used": 2000
+   },
+   "retention": {
+    "unconditional_selected_is_fitted_plugin": {
+     "count": 8,
+     "of": 800,
+     "share": 0.01
+    },
+    "certified_near_minimax_and_plugin_retained": {
+     "count": 8,
+     "of": 800,
+     "share": 0.01
+    },
+    "near_minimax_benchmark": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "retained_without_near_minimax_certificate": {
+     "count": 0,
+     "of": 800
+    },
+    "fit_failure_equal_allocation_fallback": {
+     "count": 0,
+     "of": 800
+    }
+   },
+   "class_attainability": {
+    "0.02": {
+     "unattainable": 800
+    },
+    "0.05": {
+     "unattainable": 576,
+     "attainable": 205,
+     "unresolved": 19
+    },
+    "0.1": {
+     "attainable": 750,
+     "unattainable": 49,
+     "unresolved": 1
+    }
+   },
+   "plugin_state": {
+    "0.02": {
+     "challenger": 800
+    },
+    "0.05": {
+     "challenger": 753,
+     "completed": 47
+    },
+    "0.1": {
+     "challenger": 359,
+     "completed": 438,
+     "unresolved": 3
+    }
+   },
+   "true_coefficient_in_fitted_union": {
+    "False": 800
+   },
+   "descriptive_subsets_of_primary_contrast": {
+    "action_changed": {
+     "n": 792,
+     "mean": 0.011157653244298644,
+     "ci95": [
+      0.00887136715850322,
+      0.013428773080382603
+     ],
+     "mc_se": 0.0011870848430476529,
+     "resamples_used": 2000
+    },
+    "action_unchanged": {
+     "n": 8,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "mc_se": 0.0,
+     "resamples_used": 2000
+    },
+    "by_plugin_state_at_primary_tau": {
+     "challenger": {
+      "n": 753,
+      "mean": 0.011709032971399677,
+      "ci95": [
+       0.0093248407126808,
+       0.014071251113822906
+      ],
+      "mc_se": 0.0012423168879632527,
+      "resamples_used": 2000
+     },
+     "completed": {
+      "n": 47,
+      "mean": 0.000424671106820583,
+      "ci95": [
+       -0.00237965186581075,
+       0.0030897513611780956
+      ],
+      "mc_se": 0.0013982070640898758,
+      "resamples_used": 2000
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved_unsupported_component": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "invalid": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_plugin_audit": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_class_attainability_at_primary_tau": {
+     "attainable": {
+      "n": 205,
+      "mean": 0.002715583762171407,
+      "ci95": [
+       0.0004953284092014462,
+       0.004953115847748586
+      ],
+      "mc_se": 0.0011660821304559034,
+      "resamples_used": 2000
+     },
+     "unattainable": {
+      "n": 576,
+      "mean": 0.014229082815035198,
+      "ci95": [
+       0.011226000477887995,
+       0.017300351408264424
+      ],
+      "mc_se": 0.001551972320004924,
+      "resamples_used": 2000
+     },
+     "unresolved": {
+      "n": 19,
+      "mean": 0.004432368251532233,
+      "ci95": [
+       -0.005250244890074418,
+       0.01338807859740084
+      ],
+      "mc_se": 0.004926239588582906,
+      "resamples_used": 2000
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_defined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_primary_record": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_true_coefficient_flag": {
+     "True": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "False": {
+      "n": 800,
+      "mean": 0.011046076711855656,
+      "ci95": [
+       0.008749938936805302,
+       0.01328610297346424
+      ],
+      "mc_se": 0.0011758626640344628,
+      "resamples_used": 2000
+     },
+     "unknown": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_reached": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    }
+   },
+   "secondary_incumbents": {
+    "far_admitted": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.12162196338178777,
+      "ci95": [
+       0.1137497701077245,
+       0.12951448672776517
+      ],
+      "mc_se": 0.003937395296331198,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.040879566858679606,
+      "ci95": [
+       -0.047651951346910526,
+       -0.03410062330849185
+      ],
+      "mc_se": 0.003390203565491188,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.05192564357053525,
+      "ci95": [
+       0.04482163428091871,
+       0.05907657587559361
+      ],
+      "mc_se": 0.0036307116483656693,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "challenger": 800
+      },
+      "0.05": {
+       "challenger": 800
+      },
+      "0.1": {
+       "challenger": 726,
+       "completed": 73,
+       "unresolved": 1
+      }
+     }
+    },
+    "perturbed": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.09461698587310804,
+      "ci95": [
+       0.09235739191578136,
+       0.09674572489078809
+      ],
+      "mc_se": 0.0011043744846830942,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.013874589349999873,
+      "ci95": [
+       -0.016890500197451936,
+       -0.010766210406901379
+      ],
+      "mc_se": 0.001605666704819291,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.02492066606185553,
+      "ci95": [
+       0.022559958860348717,
+       0.02731686963814702
+      ],
+      "mc_se": 0.0011951430645128712,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "challenger": 800
+      },
+      "0.05": {
+       "challenger": 800
+      },
+      "0.1": {
+       "challenger": 502,
+       "completed": 298
+      }
+     }
+    }
+   }
+  },
+  "xi0.2_prodB_hidden|rho=2.0": {
+   "denominators": {
+    "expected": 800,
+    "recorded": 800,
+    "evaluable_pairs": 800,
+    "missing_pairs": 0,
+    "objective_undefined": 0
+   },
+   "failure_causes": {
+    "stage_errors": {},
+    "fit_failed": 0,
+    "class_status": {
+     "ok": 800
+    },
+    "gap_status": {
+     "near_minimax": 800
+    },
+    "primary_incomplete": 0,
+    "quarantined_primary": 0,
+    "contradicted_by_secondary": 0,
+    "capsule_floor_certificate": {
+     "produced": 800
+    }
+   },
+   "selection_source": {
+    "near_minimax": 800
+   },
+   "primary_contrast_selected_minus_plugin_policy": {
+    "n": 800,
+    "mean": 0.013615488166385714,
+    "ci95": [
+     0.01129381814378185,
+     0.01595093581516341
+    ],
+    "mc_se": 0.0012218801015062585,
+    "resamples_used": 2000
+   },
+   "true_regret_selected": {
+    "n": 800,
+    "mean": 0.08331180797763825,
+    "ci95": [
+     0.07960450911363161,
+     0.08679792930940824
+    ],
+    "mc_se": 0.00182023932961213,
+    "resamples_used": 2000
+   },
+   "true_regret_plugin_policy": {
+    "n": 800,
+    "mean": 0.06969631981125252,
+    "ci95": [
+     0.0665950774732372,
+     0.07245848116405008
+    ],
+    "mc_se": 0.0014986158494237189,
+    "resamples_used": 2000
+   },
+   "true_regret_equal_allocation": {
+    "n": 800,
+    "mean": 0.10552417153957422,
+    "ci95": [
+     0.10552417153957422,
+     0.10552417153957422
+    ],
+    "mc_se": 1.4728825194429938e-18,
+    "resamples_used": 2000
+   },
+   "model_relative_upper_bound_change": {
+    "n": 800,
+    "mean": -0.05052389144897461,
+    "ci95": [
+     -0.052958582401275635,
+     -0.04796688032150268
+    ],
+    "mc_se": 0.0012767057652899557,
+    "resamples_used": 2000
+   },
+   "retention": {
+    "unconditional_selected_is_fitted_plugin": {
+     "count": 4,
+     "of": 800,
+     "share": 0.005
+    },
+    "certified_near_minimax_and_plugin_retained": {
+     "count": 4,
+     "of": 800,
+     "share": 0.005
+    },
+    "near_minimax_benchmark": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "retained_without_near_minimax_certificate": {
+     "count": 0,
+     "of": 800
+    },
+    "fit_failure_equal_allocation_fallback": {
+     "count": 0,
+     "of": 800
+    }
+   },
+   "class_attainability": {
+    "0.02": {
+     "unattainable": 800
+    },
+    "0.05": {
+     "unattainable": 797,
+     "attainable": 2,
+     "unresolved": 1
+    },
+    "0.1": {
+     "unattainable": 376,
+     "attainable": 411,
+     "unresolved": 13
+    }
+   },
+   "plugin_state": {
+    "0.02": {
+     "challenger": 800
+    },
+    "0.05": {
+     "challenger": 800
+    },
+    "0.1": {
+     "challenger": 662,
+     "completed": 137,
+     "unresolved": 1
+    }
+   },
+   "true_coefficient_in_fitted_union": {
+    "False": 800
+   },
+   "descriptive_subsets_of_primary_contrast": {
+    "action_changed": {
+     "n": 796,
+     "mean": 0.013683907704910266,
+     "ci95": [
+      0.011343234421203312,
+      0.016071471854068927
+     ],
+     "mc_se": 0.0012275444731413958,
+     "resamples_used": 2000
+    },
+    "action_unchanged": {
+     "n": 4,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "mc_se": 0.0,
+     "resamples_used": 1962
+    },
+    "by_plugin_state_at_primary_tau": {
+     "challenger": {
+      "n": 800,
+      "mean": 0.013615488166385714,
+      "ci95": [
+       0.01129381814378185,
+       0.01595093581516341
+      ],
+      "mc_se": 0.0012218801015062585,
+      "resamples_used": 2000
+     },
+     "completed": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved_unsupported_component": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "invalid": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_plugin_audit": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_class_attainability_at_primary_tau": {
+     "attainable": {
+      "n": 2,
+      "mean": -0.003374466649833891,
+      "ci95": [
+       -0.010858163924735938,
+       0.004109230625068155
+      ],
+      "mc_se": 0.007483697274902046,
+      "resamples_used": 1740
+     },
+     "unattainable": {
+      "n": 797,
+      "mean": 0.013662831726685767,
+      "ci95": [
+       0.01132428396254239,
+       0.016022484878304138
+      ],
+      "mc_se": 0.0012260290469714495,
+      "resamples_used": 2000
+     },
+     "unresolved": {
+      "n": 1,
+      "mean": 0.009862580239683283
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_defined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_primary_record": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_true_coefficient_flag": {
+     "True": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "False": {
+      "n": 800,
+      "mean": 0.013615488166385714,
+      "ci95": [
+       0.01129381814378185,
+       0.01595093581516341
+      ],
+      "mc_se": 0.0012218801015062585,
+      "resamples_used": 2000
+     },
+     "unknown": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_reached": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    }
+   },
+   "secondary_incumbents": {
+    "far_admitted": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.14868667932325633,
+      "ci95": [
+       0.13941490431446704,
+       0.15809390204920046
+      ],
+      "mc_se": 0.0048195156904450335,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.0653748713456181,
+      "ci95": [
+       -0.07387458208647942,
+       -0.05663453734187574
+      ],
+      "mc_se": 0.004432997507406761,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.07899035951200382,
+      "ci95": [
+       0.07001537439779738,
+       0.0879078904565823
+      ],
+      "mc_se": 0.004569875114145332,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "challenger": 800
+      },
+      "0.05": {
+       "challenger": 800
+      },
+      "0.1": {
+       "challenger": 800
+      }
+     }
+    },
+    "perturbed": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.09461698587310804,
+      "ci95": [
+       0.09235739191578136,
+       0.09674572489078809
+      ],
+      "mc_se": 0.0011043744846830942,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.011305177895469814,
+      "ci95": [
+       -0.014390682263149037,
+       -0.008247939149341594
+      ],
+      "mc_se": 0.0016147872898783955,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.02492066606185553,
+      "ci95": [
+       0.022559958860348717,
+       0.02731686963814702
+      ],
+      "mc_se": 0.0011951430645128712,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "challenger": 800
+      },
+      "0.05": {
+       "challenger": 800
+      },
+      "0.1": {
+       "challenger": 762,
+       "completed": 37,
+       "unresolved": 1
+      }
+     }
+    }
+   }
+  },
+  "xi0.2_prodB_oracle|rho=0.5": {
+   "denominators": {
+    "expected": 800,
+    "recorded": 800,
+    "evaluable_pairs": 800,
+    "missing_pairs": 0,
+    "objective_undefined": 0
+   },
+   "failure_causes": {
+    "stage_errors": {},
+    "fit_failed": 0,
+    "class_status": {
+     "ok": 800
+    },
+    "gap_status": {
+     "near_minimax": 800
+    },
+    "primary_incomplete": 0,
+    "quarantined_primary": 0,
+    "contradicted_by_secondary": 0,
+    "capsule_floor_certificate": {
+     "produced": 800
+    }
+   },
+   "selection_source": {
+    "near_minimax": 800
+   },
+   "primary_contrast_selected_minus_plugin_policy": {
+    "n": 800,
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "true_regret_selected": {
+    "n": 800,
+    "mean": 0.0005636951271084197,
+    "ci95": [
+     0.0005273743744006223,
+     0.0006028909375204326
+    ],
+    "mc_se": 1.9903468042610015e-05,
+    "resamples_used": 2000
+   },
+   "true_regret_plugin_policy": {
+    "n": 800,
+    "mean": 0.0005636951271084197,
+    "ci95": [
+     0.0005273743744006223,
+     0.0006028909375204326
+    ],
+    "mc_se": 1.9903468042610015e-05,
+    "resamples_used": 2000
+   },
+   "true_regret_equal_allocation": {
+    "n": 800,
+    "mean": 0.10552417153957422,
+    "ci95": [
+     0.10552417153957422,
+     0.10552417153957422
+    ],
+    "mc_se": 1.4728825194429938e-18,
+    "resamples_used": 2000
+   },
+   "model_relative_upper_bound_change": {
+    "n": 800,
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "retention": {
+    "unconditional_selected_is_fitted_plugin": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "certified_near_minimax_and_plugin_retained": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "near_minimax_benchmark": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "retained_without_near_minimax_certificate": {
+     "count": 0,
+     "of": 800
+    },
+    "fit_failure_equal_allocation_fallback": {
+     "count": 0,
+     "of": 800
+    }
+   },
+   "class_attainability": {
+    "0.02": {
+     "attainable": 800
+    },
+    "0.05": {
+     "attainable": 800
+    },
+    "0.1": {
+     "attainable": 800
+    }
+   },
+   "plugin_state": {
+    "0.02": {
+     "completed": 800
+    },
+    "0.05": {
+     "completed": 800
+    },
+    "0.1": {
+     "completed": 800
+    }
+   },
+   "true_coefficient_in_fitted_union": {
+    "True": 651,
+    "False": 149
+   },
+   "descriptive_subsets_of_primary_contrast": {
+    "action_changed": {
+     "n": 0,
+     "estimate": "not estimable"
+    },
+    "action_unchanged": {
+     "n": 800,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "mc_se": 0.0,
+     "resamples_used": 2000
+    },
+    "by_plugin_state_at_primary_tau": {
+     "challenger": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "completed": {
+      "n": 800,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved_unsupported_component": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "invalid": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_plugin_audit": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_class_attainability_at_primary_tau": {
+     "attainable": {
+      "n": 800,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "unattainable": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_defined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_primary_record": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_true_coefficient_flag": {
+     "True": {
+      "n": 651,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "False": {
+      "n": 149,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "unknown": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_reached": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    }
+   },
+   "secondary_incumbents": {
+    "far_admitted": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.0015560445218033008,
+      "ci95": [
+       0.0014812052352893355,
+       0.001632902306521085
+      ],
+      "mc_se": 3.978951237437665e-05,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.0009923493946948812,
+      "ci95": [
+       -0.0010702079673966347,
+       -0.00091714655413428
+      ],
+      "mc_se": 3.977804678376981e-05,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.0009923493946948812,
+      "ci95": [
+       0.00091714655413428,
+       0.0010702079673966347
+      ],
+      "mc_se": 3.977804678376981e-05,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "completed": 800
+      },
+      "0.05": {
+       "completed": 800
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    },
+    "perturbed": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.013541163862532301,
+      "ci95": [
+       0.013309558763131828,
+       0.01379476444129206
+      ],
+      "mc_se": 0.00012759952709133317,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.012977468735423882,
+      "ci95": [
+       -0.013220141870787839,
+       -0.012747629694337216
+      ],
+      "mc_se": 0.0001257286325104357,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.012977468735423882,
+      "ci95": [
+       0.012747629694337216,
+       0.013220141870787839
+      ],
+      "mc_se": 0.0001257286325104357,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "challenger": 800
+      },
+      "0.05": {
+       "completed": 800
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    }
+   }
+  },
+  "xi0.2_prodB_oracle|rho=1.0": {
+   "denominators": {
+    "expected": 800,
+    "recorded": 800,
+    "evaluable_pairs": 800,
+    "missing_pairs": 0,
+    "objective_undefined": 0
+   },
+   "failure_causes": {
+    "stage_errors": {},
+    "fit_failed": 0,
+    "class_status": {
+     "ok": 800
+    },
+    "gap_status": {
+     "near_minimax": 800
+    },
+    "primary_incomplete": 0,
+    "quarantined_primary": 0,
+    "contradicted_by_secondary": 0,
+    "capsule_floor_certificate": {
+     "produced": 800
+    }
+   },
+   "selection_source": {
+    "near_minimax": 800
+   },
+   "primary_contrast_selected_minus_plugin_policy": {
+    "n": 800,
+    "mean": -9.68106868535079e-07,
+    "ci95": [
+     -2.9043206056052368e-06,
+     0.0
+    ],
+    "mc_se": 9.68106868535079e-07,
+    "resamples_used": 2000
+   },
+   "true_regret_selected": {
+    "n": 800,
+    "mean": 0.0005627270202398847,
+    "ci95": [
+     0.0005263783955235339,
+     0.000602491900036042
+    ],
+    "mc_se": 1.9909011531295875e-05,
+    "resamples_used": 2000
+   },
+   "true_regret_plugin_policy": {
+    "n": 800,
+    "mean": 0.0005636951271084197,
+    "ci95": [
+     0.0005273743744006223,
+     0.0006028909375204326
+    ],
+    "mc_se": 1.9903468042610015e-05,
+    "resamples_used": 2000
+   },
+   "true_regret_equal_allocation": {
+    "n": 800,
+    "mean": 0.10552417153957422,
+    "ci95": [
+     0.10552417153957422,
+     0.10552417153957422
+    ],
+    "mc_se": 1.4728825194429938e-18,
+    "resamples_used": 2000
+   },
+   "model_relative_upper_bound_change": {
+    "n": 800,
+    "mean": -1.6307830810546875e-06,
+    "ci95": [
+     -4.892349243164062e-06,
+     0.0
+    ],
+    "mc_se": 1.6307830810546873e-06,
+    "resamples_used": 2000
+   },
+   "retention": {
+    "unconditional_selected_is_fitted_plugin": {
+     "count": 799,
+     "of": 800,
+     "share": 0.99875
+    },
+    "certified_near_minimax_and_plugin_retained": {
+     "count": 799,
+     "of": 800,
+     "share": 0.99875
+    },
+    "near_minimax_benchmark": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "retained_without_near_minimax_certificate": {
+     "count": 0,
+     "of": 800
+    },
+    "fit_failure_equal_allocation_fallback": {
+     "count": 0,
+     "of": 800
+    }
+   },
+   "class_attainability": {
+    "0.02": {
+     "attainable": 800
+    },
+    "0.05": {
+     "attainable": 800
+    },
+    "0.1": {
+     "attainable": 800
+    }
+   },
+   "plugin_state": {
+    "0.02": {
+     "completed": 800
+    },
+    "0.05": {
+     "completed": 800
+    },
+    "0.1": {
+     "completed": 800
+    }
+   },
+   "true_coefficient_in_fitted_union": {
+    "True": 780,
+    "False": 20
+   },
+   "descriptive_subsets_of_primary_contrast": {
+    "action_changed": {
+     "n": 1,
+     "mean": -0.0007744854948280632
+    },
+    "action_unchanged": {
+     "n": 799,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "mc_se": 0.0,
+     "resamples_used": 2000
+    },
+    "by_plugin_state_at_primary_tau": {
+     "challenger": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "completed": {
+      "n": 800,
+      "mean": -9.68106868535079e-07,
+      "ci95": [
+       -2.9043206056052368e-06,
+       0.0
+      ],
+      "mc_se": 9.68106868535079e-07,
+      "resamples_used": 2000
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved_unsupported_component": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "invalid": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_plugin_audit": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_class_attainability_at_primary_tau": {
+     "attainable": {
+      "n": 800,
+      "mean": -9.68106868535079e-07,
+      "ci95": [
+       -2.9043206056052368e-06,
+       0.0
+      ],
+      "mc_se": 9.68106868535079e-07,
+      "resamples_used": 2000
+     },
+     "unattainable": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_defined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_primary_record": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_true_coefficient_flag": {
+     "True": {
+      "n": 780,
+      "mean": -9.9293012157444e-07,
+      "ci95": [
+       -2.994144954232203e-06,
+       0.0
+      ],
+      "mc_se": 9.929301215744401e-07,
+      "resamples_used": 2000
+     },
+     "False": {
+      "n": 20,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "unknown": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_reached": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    }
+   },
+   "secondary_incumbents": {
+    "far_admitted": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.002364053296604299,
+      "ci95": [
+       0.002266729705133467,
+       0.0024711087095101525
+      ],
+      "mc_se": 5.356647155466276e-05,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.0018013262763644144,
+      "ci95": [
+       -0.0019111158356101164,
+       -0.0016973613723320587
+      ],
+      "mc_se": 5.451282850091772e-05,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.0018003581694958793,
+      "ci95": [
+       0.0016964892925650987,
+       0.0019100860539908442
+      ],
+      "mc_se": 5.451322279206509e-05,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "completed": 800
+      },
+      "0.05": {
+       "completed": 800
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    },
+    "perturbed": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.013541163862532301,
+      "ci95": [
+       0.013309558763131828,
+       0.01379476444129206
+      ],
+      "mc_se": 0.00012759952709133317,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.012978436842292416,
+      "ci95": [
+       -0.013220141870787839,
+       -0.012748024235528465
+      ],
+      "mc_se": 0.00012568901281452273,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.012977468735423882,
+      "ci95": [
+       0.012747629694337216,
+       0.013220141870787839
+      ],
+      "mc_se": 0.0001257286325104357,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "challenger": 800
+      },
+      "0.05": {
+       "completed": 800
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    }
+   }
+  },
+  "xi0.2_prodB_oracle|rho=2.0": {
+   "denominators": {
+    "expected": 800,
+    "recorded": 800,
+    "evaluable_pairs": 800,
+    "missing_pairs": 0,
+    "objective_undefined": 0
+   },
+   "failure_causes": {
+    "stage_errors": {},
+    "fit_failed": 0,
+    "class_status": {
+     "ok": 800
+    },
+    "gap_status": {
+     "near_minimax": 800
+    },
+    "primary_incomplete": 0,
+    "quarantined_primary": 0,
+    "contradicted_by_secondary": 0,
+    "capsule_floor_certificate": {
+     "produced": 800
+    }
+   },
+   "selection_source": {
+    "near_minimax": 800
+   },
+   "primary_contrast_selected_minus_plugin_policy": {
+    "n": 800,
+    "mean": -0.00012717559601659127,
+    "ci95": [
+     -0.00014746923893159994,
+     -0.00010851772531004445
+    ],
+    "mc_se": 1.006864245613044e-05,
+    "resamples_used": 2000
+   },
+   "true_regret_selected": {
+    "n": 800,
+    "mean": 0.00043651953109182846,
+    "ci95": [
+     0.0004015431592581397,
+     0.00047350536491460227
+    ],
+    "mc_se": 1.885920596399706e-05,
+    "resamples_used": 2000
+   },
+   "true_regret_plugin_policy": {
+    "n": 800,
+    "mean": 0.0005636951271084197,
+    "ci95": [
+     0.0005273743744006223,
+     0.0006028909375204326
+    ],
+    "mc_se": 1.9903468042610015e-05,
+    "resamples_used": 2000
+   },
+   "true_regret_equal_allocation": {
+    "n": 800,
+    "mean": 0.10552417153957422,
+    "ci95": [
+     0.10552417153957422,
+     0.10552417153957422
+    ],
+    "mc_se": 1.4728825194429938e-18,
+    "resamples_used": 2000
+   },
+   "model_relative_upper_bound_change": {
+    "n": 800,
+    "mean": -0.00029628753662109376,
+    "ci95": [
+     -0.0003382503986358643,
+     -0.0002567765712738037
+    ],
+    "mc_se": 2.14050353862331e-05,
+    "resamples_used": 2000
+   },
+   "retention": {
+    "unconditional_selected_is_fitted_plugin": {
+     "count": 619,
+     "of": 800,
+     "share": 0.77375
+    },
+    "certified_near_minimax_and_plugin_retained": {
+     "count": 619,
+     "of": 800,
+     "share": 0.77375
+    },
+    "near_minimax_benchmark": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "retained_without_near_minimax_certificate": {
+     "count": 0,
+     "of": 800
+    },
+    "fit_failure_equal_allocation_fallback": {
+     "count": 0,
+     "of": 800
+    }
+   },
+   "class_attainability": {
+    "0.02": {
+     "attainable": 800
+    },
+    "0.05": {
+     "attainable": 800
+    },
+    "0.1": {
+     "attainable": 800
+    }
+   },
+   "plugin_state": {
+    "0.02": {
+     "completed": 800
+    },
+    "0.05": {
+     "completed": 800
+    },
+    "0.1": {
+     "completed": 800
+    }
+   },
+   "true_coefficient_in_fitted_union": {
+    "True": 798,
+    "False": 2
+   },
+   "descriptive_subsets_of_primary_contrast": {
+    "action_changed": {
+     "n": 181,
+     "mean": -0.0005621020818412874,
+     "ci95": [
+      -0.0006119302013235893,
+      -0.0005161517794432449
+     ],
+     "mc_se": 2.5115392920147373e-05,
+     "resamples_used": 2000
+    },
+    "action_unchanged": {
+     "n": 619,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "mc_se": 0.0,
+     "resamples_used": 2000
+    },
+    "by_plugin_state_at_primary_tau": {
+     "challenger": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "completed": {
+      "n": 800,
+      "mean": -0.00012717559601659127,
+      "ci95": [
+       -0.00014746923893159994,
+       -0.00010851772531004445
+      ],
+      "mc_se": 1.006864245613044e-05,
+      "resamples_used": 2000
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved_unsupported_component": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "invalid": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_plugin_audit": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_class_attainability_at_primary_tau": {
+     "attainable": {
+      "n": 800,
+      "mean": -0.00012717559601659127,
+      "ci95": [
+       -0.00014746923893159994,
+       -0.00010851772531004445
+      ],
+      "mc_se": 1.006864245613044e-05,
+      "resamples_used": 2000
+     },
+     "unattainable": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_defined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_primary_record": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_true_coefficient_flag": {
+     "True": {
+      "n": 798,
+      "mean": -0.0001274943318462068,
+      "ci95": [
+       -0.00014769683579146772,
+       -0.00010872069565922756
+      ],
+      "mc_se": 1.009136700476984e-05,
+      "resamples_used": 2000
+     },
+     "False": {
+      "n": 2,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 1745
+     },
+     "unknown": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_reached": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    }
+   },
+   "secondary_incumbents": {
+    "far_admitted": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.004127600917255228,
+      "ci95": [
+       0.00398211929045363,
+       0.004279999788797989
+      ],
+      "mc_se": 7.577659262532383e-05,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.0036910813861633996,
+      "ci95": [
+       -0.0038449270530393925,
+       -0.003545429232937651
+      ],
+      "mc_se": 7.556282742723462e-05,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.0035639057901468087,
+      "ci95": [
+       0.0034138330159239833,
+       0.003719157029723657
+      ],
+      "mc_se": 7.850272154250031e-05,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "completed": 552,
+       "challenger": 248
+      },
+      "0.05": {
+       "completed": 800
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    },
+    "perturbed": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.013541163862532301,
+      "ci95": [
+       0.013309558763131828,
+       0.01379476444129206
+      ],
+      "mc_se": 0.00012759952709133317,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.013104644331440471,
+      "ci95": [
+       -0.013335470602671266,
+       -0.012885666911486958
+      ],
+      "mc_se": 0.00011977963145735985,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.012977468735423882,
+      "ci95": [
+       0.012747629694337216,
+       0.013220141870787839
+      ],
+      "mc_se": 0.0001257286325104357,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "challenger": 800
+      },
+      "0.05": {
+       "completed": 800
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    }
+   }
+  },
+  "xi0.8_prodA_hidden|rho=0.5": {
+   "denominators": {
+    "expected": 800,
+    "recorded": 800,
+    "evaluable_pairs": 800,
+    "missing_pairs": 0,
+    "objective_undefined": 0
+   },
+   "failure_causes": {
+    "stage_errors": {},
+    "fit_failed": 0,
+    "class_status": {
+     "ok": 800
+    },
+    "gap_status": {
+     "near_minimax": 800
+    },
+    "primary_incomplete": 0,
+    "quarantined_primary": 0,
+    "contradicted_by_secondary": 0,
+    "capsule_floor_certificate": {
+     "produced": 800
+    }
+   },
+   "selection_source": {
+    "near_minimax": 800
+   },
+   "primary_contrast_selected_minus_plugin_policy": {
+    "n": 800,
+    "mean": 0.0005240649776236808,
+    "ci95": [
+     0.00039271317150188387,
+     0.0006451602591009666
+    ],
+    "mc_se": 6.355873077267106e-05,
+    "resamples_used": 2000
+   },
+   "true_regret_selected": {
+    "n": 800,
+    "mean": 0.003964921593099051,
+    "ci95": [
+     0.003726461769057501,
+     0.004203232047928566
+    ],
+    "mc_se": 0.00011982002533666021,
+    "resamples_used": 2000
+   },
+   "true_regret_plugin_policy": {
+    "n": 800,
+    "mean": 0.00344085661547537,
+    "ci95": [
+     0.0032292838262090863,
+     0.003642564276229996
+    ],
+    "mc_se": 0.00010145475106304404,
+    "resamples_used": 2000
+   },
+   "true_regret_equal_allocation": {
+    "n": 800,
+    "mean": 0.006911369329165008,
+    "ci95": [
+     0.006911369329165008,
+     0.006911369329165008
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "model_relative_upper_bound_change": {
+    "n": 800,
+    "mean": -0.002325887680053711,
+    "ci95": [
+     -0.002519997835159302,
+     -0.002125293493270874
+    ],
+    "mc_se": 9.872016357803881e-05,
+    "resamples_used": 2000
+   },
+   "retention": {
+    "unconditional_selected_is_fitted_plugin": {
+     "count": 394,
+     "of": 800,
+     "share": 0.4925
+    },
+    "certified_near_minimax_and_plugin_retained": {
+     "count": 394,
+     "of": 800,
+     "share": 0.4925
+    },
+    "near_minimax_benchmark": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "retained_without_near_minimax_certificate": {
+     "count": 0,
+     "of": 800
+    },
+    "fit_failure_equal_allocation_fallback": {
+     "count": 0,
+     "of": 800
+    }
+   },
+   "class_attainability": {
+    "0.02": {
+     "attainable": 800
+    },
+    "0.05": {
+     "attainable": 800
+    },
+    "0.1": {
+     "attainable": 800
+    }
+   },
+   "plugin_state": {
+    "0.02": {
+     "completed": 790,
+     "challenger": 10
+    },
+    "0.05": {
+     "completed": 800
+    },
+    "0.1": {
+     "completed": 800
+    }
+   },
+   "true_coefficient_in_fitted_union": {
+    "False": 800
+   },
+   "descriptive_subsets_of_primary_contrast": {
+    "action_changed": {
+     "n": 406,
+     "mean": 0.0010326403499974005,
+     "ci95": [
+      0.0007809339464000946,
+      0.0012606299838112832
+     ],
+     "mc_se": 0.00012002966554488693,
+     "resamples_used": 2000
+    },
+    "action_unchanged": {
+     "n": 394,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "mc_se": 0.0,
+     "resamples_used": 2000
+    },
+    "by_plugin_state_at_primary_tau": {
+     "challenger": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "completed": {
+      "n": 800,
+      "mean": 0.0005240649776236808,
+      "ci95": [
+       0.00039271317150188387,
+       0.0006451602591009666
+      ],
+      "mc_se": 6.355873077267106e-05,
+      "resamples_used": 2000
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved_unsupported_component": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "invalid": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_plugin_audit": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_class_attainability_at_primary_tau": {
+     "attainable": {
+      "n": 800,
+      "mean": 0.0005240649776236808,
+      "ci95": [
+       0.00039271317150188387,
+       0.0006451602591009666
+      ],
+      "mc_se": 6.355873077267106e-05,
+      "resamples_used": 2000
+     },
+     "unattainable": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_defined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_primary_record": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_true_coefficient_flag": {
+     "True": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "False": {
+      "n": 800,
+      "mean": 0.0005240649776236808,
+      "ci95": [
+       0.00039271317150188387,
+       0.0006451602591009666
+      ],
+      "mc_se": 6.355873077267106e-05,
+      "resamples_used": 2000
+     },
+     "unknown": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_reached": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    }
+   },
+   "secondary_incumbents": {
+    "far_admitted": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.007593919915853885,
+      "ci95": [
+       0.007101781032101813,
+       0.008048426608555072
+      ],
+      "mc_se": 0.00024501224864537417,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.0036289983227548337,
+      "ci95": [
+       -0.004000348629231586,
+       -0.003245744354599568
+      ],
+      "mc_se": 0.000193735618688878,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.004153063300378515,
+      "ci95": [
+       0.003706104421161494,
+       0.004581933266923556
+      ],
+      "mc_se": 0.00022116159280153135,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "completed": 730,
+       "challenger": 69,
+       "unresolved": 1
+      },
+      "0.05": {
+       "completed": 800
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    },
+    "perturbed": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.01726380697050624,
+      "ci95": [
+       0.016804640718268454,
+       0.017719004014208138
+      ],
+      "mc_se": 0.00023960473905276458,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.013298885377407192,
+      "ci95": [
+       -0.013837280043907324,
+       -0.012763488092048707
+      ],
+      "mc_se": 0.0002848346921486942,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.013822950355030872,
+      "ci95": [
+       0.013277968474766552,
+       0.014361739926646591
+      ],
+      "mc_se": 0.0002799916832199239,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "challenger": 794,
+       "completed": 6
+      },
+      "0.05": {
+       "completed": 793,
+       "challenger": 7
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    }
+   }
+  },
+  "xi0.8_prodA_hidden|rho=1.0": {
+   "denominators": {
+    "expected": 800,
+    "recorded": 800,
+    "evaluable_pairs": 800,
+    "missing_pairs": 0,
+    "objective_undefined": 0
+   },
+   "failure_causes": {
+    "stage_errors": {},
+    "fit_failed": 0,
+    "class_status": {
+     "ok": 800
+    },
+    "gap_status": {
+     "near_minimax": 800
+    },
+    "primary_incomplete": 0,
+    "quarantined_primary": 0,
+    "contradicted_by_secondary": 0,
+    "capsule_floor_certificate": {
+     "produced": 800
+    }
+   },
+   "selection_source": {
+    "near_minimax": 800
+   },
+   "primary_contrast_selected_minus_plugin_policy": {
+    "n": 800,
+    "mean": 0.0006608895179178081,
+    "ci95": [
+     0.0005151049841385918,
+     0.0007933489763893916
+    ],
+    "mc_se": 7.094602143780723e-05,
+    "resamples_used": 2000
+   },
+   "true_regret_selected": {
+    "n": 800,
+    "mean": 0.004101746133393178,
+    "ci95": [
+     0.003850326299140369,
+     0.004343171472547116
+    ],
+    "mc_se": 0.00012474557835117134,
+    "resamples_used": 2000
+   },
+   "true_regret_plugin_policy": {
+    "n": 800,
+    "mean": 0.00344085661547537,
+    "ci95": [
+     0.0032292838262090863,
+     0.003642564276229996
+    ],
+    "mc_se": 0.00010145475106304404,
+    "resamples_used": 2000
+   },
+   "true_regret_equal_allocation": {
+    "n": 800,
+    "mean": 0.006911369329165008,
+    "ci95": [
+     0.006911369329165008,
+     0.006911369329165008
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "model_relative_upper_bound_change": {
+    "n": 800,
+    "mean": -0.0033659267425537108,
+    "ci95": [
+     -0.0035957059860229493,
+     -0.003137153387069702
+    ],
+    "mc_se": 0.00011661937407204373,
+    "resamples_used": 2000
+   },
+   "retention": {
+    "unconditional_selected_is_fitted_plugin": {
+     "count": 278,
+     "of": 800,
+     "share": 0.3475
+    },
+    "certified_near_minimax_and_plugin_retained": {
+     "count": 278,
+     "of": 800,
+     "share": 0.3475
+    },
+    "near_minimax_benchmark": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "retained_without_near_minimax_certificate": {
+     "count": 0,
+     "of": 800
+    },
+    "fit_failure_equal_allocation_fallback": {
+     "count": 0,
+     "of": 800
+    }
+   },
+   "class_attainability": {
+    "0.02": {
+     "attainable": 800
+    },
+    "0.05": {
+     "attainable": 800
+    },
+    "0.1": {
+     "attainable": 800
+    }
+   },
+   "plugin_state": {
+    "0.02": {
+     "completed": 771,
+     "challenger": 28,
+     "unresolved": 1
+    },
+    "0.05": {
+     "completed": 800
+    },
+    "0.1": {
+     "completed": 800
+    }
+   },
+   "true_coefficient_in_fitted_union": {
+    "False": 800
+   },
+   "descriptive_subsets_of_primary_contrast": {
+    "action_changed": {
+     "n": 522,
+     "mean": 0.0010128574987246103,
+     "ci95": [
+      0.0007936626677754856,
+      0.0012119702581623664
+     ],
+     "mc_se": 0.00010557342722460617,
+     "resamples_used": 2000
+    },
+    "action_unchanged": {
+     "n": 278,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "mc_se": 0.0,
+     "resamples_used": 2000
+    },
+    "by_plugin_state_at_primary_tau": {
+     "challenger": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "completed": {
+      "n": 800,
+      "mean": 0.0006608895179178081,
+      "ci95": [
+       0.0005151049841385918,
+       0.0007933489763893916
+      ],
+      "mc_se": 7.094602143780723e-05,
+      "resamples_used": 2000
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved_unsupported_component": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "invalid": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_plugin_audit": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_class_attainability_at_primary_tau": {
+     "attainable": {
+      "n": 800,
+      "mean": 0.0006608895179178081,
+      "ci95": [
+       0.0005151049841385918,
+       0.0007933489763893916
+      ],
+      "mc_se": 7.094602143780723e-05,
+      "resamples_used": 2000
+     },
+     "unattainable": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_defined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_primary_record": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_true_coefficient_flag": {
+     "True": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "False": {
+      "n": 800,
+      "mean": 0.0006608895179178081,
+      "ci95": [
+       0.0005151049841385918,
+       0.0007933489763893916
+      ],
+      "mc_se": 7.094602143780723e-05,
+      "resamples_used": 2000
+     },
+     "unknown": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_reached": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    }
+   },
+   "secondary_incumbents": {
+    "far_admitted": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.009804447712673811,
+      "ci95": [
+       0.009215160734562413,
+       0.010389638933938069
+      ],
+      "mc_se": 0.000298561081515812,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.005702701579280633,
+      "ci95": [
+       -0.006186668812031463,
+       -0.005205764539722135
+      ],
+      "mc_se": 0.000253608671264837,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.006363591097198442,
+      "ci95": [
+       0.005801644762226153,
+       0.006912069227502396
+      ],
+      "mc_se": 0.00027839050701224664,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "challenger": 342,
+       "completed": 456,
+       "unresolved": 2
+      },
+      "0.05": {
+       "completed": 798,
+       "challenger": 2
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    },
+    "perturbed": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.01726380697050624,
+      "ci95": [
+       0.016804640718268454,
+       0.017719004014208138
+      ],
+      "mc_se": 0.00023960473905276458,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.013162060837113066,
+      "ci95": [
+       -0.013707210142432591,
+       -0.012609318693528774
+      ],
+      "mc_se": 0.0002867231678969191,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.013822950355030872,
+      "ci95": [
+       0.013277968474766552,
+       0.014361739926646591
+      ],
+      "mc_se": 0.0002799916832199239,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "challenger": 800
+      },
+      "0.05": {
+       "completed": 766,
+       "challenger": 34
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    }
+   }
+  },
+  "xi0.8_prodA_hidden|rho=2.0": {
+   "denominators": {
+    "expected": 800,
+    "recorded": 800,
+    "evaluable_pairs": 800,
+    "missing_pairs": 0,
+    "objective_undefined": 0
+   },
+   "failure_causes": {
+    "stage_errors": {},
+    "fit_failed": 0,
+    "class_status": {
+     "ok": 800
+    },
+    "gap_status": {
+     "near_minimax": 800
+    },
+    "primary_incomplete": 0,
+    "quarantined_primary": 0,
+    "contradicted_by_secondary": 0,
+    "capsule_floor_certificate": {
+     "produced": 800
+    }
+   },
+   "selection_source": {
+    "near_minimax": 800
+   },
+   "primary_contrast_selected_minus_plugin_policy": {
+    "n": 800,
+    "mean": 0.0008968651469474103,
+    "ci95": [
+     0.0007364463928391939,
+     0.001049976415416233
+    ],
+    "mc_se": 8.014211920868994e-05,
+    "resamples_used": 2000
+   },
+   "true_regret_selected": {
+    "n": 800,
+    "mean": 0.004337721762422781,
+    "ci95": [
+     0.004071701600401424,
+     0.004592262055924745
+    ],
+    "mc_se": 0.00013121672987933752,
+    "resamples_used": 2000
+   },
+   "true_regret_plugin_policy": {
+    "n": 800,
+    "mean": 0.00344085661547537,
+    "ci95": [
+     0.0032292838262090863,
+     0.003642564276229996
+    ],
+    "mc_se": 0.00010145475106304404,
+    "resamples_used": 2000
+   },
+   "true_regret_equal_allocation": {
+    "n": 800,
+    "mean": 0.006911369329165008,
+    "ci95": [
+     0.006911369329165008,
+     0.006911369329165008
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "model_relative_upper_bound_change": {
+    "n": 800,
+    "mean": -0.004946136474609375,
+    "ci95": [
+     -0.005219838619232178,
+     -0.004667958736419678
+    ],
+    "mc_se": 0.00014202406088718715,
+    "resamples_used": 2000
+   },
+   "retention": {
+    "unconditional_selected_is_fitted_plugin": {
+     "count": 155,
+     "of": 800,
+     "share": 0.19375
+    },
+    "certified_near_minimax_and_plugin_retained": {
+     "count": 155,
+     "of": 800,
+     "share": 0.19375
+    },
+    "near_minimax_benchmark": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "retained_without_near_minimax_certificate": {
+     "count": 0,
+     "of": 800
+    },
+    "fit_failure_equal_allocation_fallback": {
+     "count": 0,
+     "of": 800
+    }
+   },
+   "class_attainability": {
+    "0.02": {
+     "attainable": 798,
+     "unattainable": 1,
+     "unresolved": 1
+    },
+    "0.05": {
+     "attainable": 800
+    },
+    "0.1": {
+     "attainable": 800
+    }
+   },
+   "plugin_state": {
+    "0.02": {
+     "completed": 618,
+     "challenger": 180,
+     "unresolved": 2
+    },
+    "0.05": {
+     "completed": 800
+    },
+    "0.1": {
+     "completed": 800
+    }
+   },
+   "true_coefficient_in_fitted_union": {
+    "False": 800
+   },
+   "descriptive_subsets_of_primary_contrast": {
+    "action_changed": {
+     "n": 645,
+     "mean": 0.0011123908799347726,
+     "ci95": [
+      0.0009157957103463161,
+      0.0012968150468868635
+     ],
+     "mc_se": 9.752572018521822e-05,
+     "resamples_used": 2000
+    },
+    "action_unchanged": {
+     "n": 155,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "mc_se": 0.0,
+     "resamples_used": 2000
+    },
+    "by_plugin_state_at_primary_tau": {
+     "challenger": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "completed": {
+      "n": 800,
+      "mean": 0.0008968651469474103,
+      "ci95": [
+       0.0007364463928391939,
+       0.001049976415416233
+      ],
+      "mc_se": 8.014211920868994e-05,
+      "resamples_used": 2000
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved_unsupported_component": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "invalid": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_plugin_audit": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_class_attainability_at_primary_tau": {
+     "attainable": {
+      "n": 800,
+      "mean": 0.0008968651469474103,
+      "ci95": [
+       0.0007364463928391939,
+       0.001049976415416233
+      ],
+      "mc_se": 8.014211920868994e-05,
+      "resamples_used": 2000
+     },
+     "unattainable": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_defined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_primary_record": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_true_coefficient_flag": {
+     "True": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "False": {
+      "n": 800,
+      "mean": 0.0008968651469474103,
+      "ci95": [
+       0.0007364463928391939,
+       0.001049976415416233
+      ],
+      "mc_se": 8.014211920868994e-05,
+      "resamples_used": 2000
+     },
+     "unknown": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_reached": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    }
+   },
+   "secondary_incumbents": {
+    "far_admitted": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.014098311723479218,
+      "ci95": [
+       0.01332158101301864,
+       0.014839876587712252
+      ],
+      "mc_se": 0.0003879191199439881,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.009760589961056438,
+      "ci95": [
+       -0.010440413857653562,
+       -0.009055644057934485
+      ],
+      "mc_se": 0.0003469432641910217,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.010657455108003849,
+      "ci95": [
+       0.009904485819612445,
+       0.011373829669876906
+      ],
+      "mc_se": 0.0003705759613551704,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "challenger": 785,
+       "completed": 15
+      },
+      "0.05": {
+       "completed": 712,
+       "challenger": 86,
+       "unresolved": 2
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    },
+    "perturbed": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.01726380697050624,
+      "ci95": [
+       0.016804640718268454,
+       0.017719004014208138
+      ],
+      "mc_se": 0.00023960473905276458,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.012926085208083462,
+      "ci95": [
+       -0.01348010725067582,
+       -0.012360004495389485
+      ],
+      "mc_se": 0.00028829329495615847,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.013822950355030872,
+      "ci95": [
+       0.013277968474766552,
+       0.014361739926646591
+      ],
+      "mc_se": 0.0002799916832199239,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "challenger": 800
+      },
+      "0.05": {
+       "completed": 635,
+       "challenger": 162,
+       "unresolved": 3
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    }
+   }
+  },
+  "xi0.8_prodA_oracle|rho=0.5": {
+   "denominators": {
+    "expected": 800,
+    "recorded": 800,
+    "evaluable_pairs": 800,
+    "missing_pairs": 0,
+    "objective_undefined": 0
+   },
+   "failure_causes": {
+    "stage_errors": {},
+    "fit_failed": 0,
+    "class_status": {
+     "ok": 800
+    },
+    "gap_status": {
+     "near_minimax": 800
+    },
+    "primary_incomplete": 0,
+    "quarantined_primary": 0,
+    "contradicted_by_secondary": 0,
+    "capsule_floor_certificate": {
+     "produced": 800
+    }
+   },
+   "selection_source": {
+    "near_minimax": 800
+   },
+   "primary_contrast_selected_minus_plugin_policy": {
+    "n": 800,
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "true_regret_selected": {
+    "n": 800,
+    "mean": 2.994832871272813e-05,
+    "ci95": [
+     2.7872072532356444e-05,
+     3.2091555190263115e-05
+    ],
+    "mc_se": 1.1070801796926154e-06,
+    "resamples_used": 2000
+   },
+   "true_regret_plugin_policy": {
+    "n": 800,
+    "mean": 2.994832871272813e-05,
+    "ci95": [
+     2.7872072532356444e-05,
+     3.2091555190263115e-05
+    ],
+    "mc_se": 1.1070801796926154e-06,
+    "resamples_used": 2000
+   },
+   "true_regret_equal_allocation": {
+    "n": 800,
+    "mean": 0.006911369329165008,
+    "ci95": [
+     0.006911369329165008,
+     0.006911369329165008
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "model_relative_upper_bound_change": {
+    "n": 800,
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "retention": {
+    "unconditional_selected_is_fitted_plugin": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "certified_near_minimax_and_plugin_retained": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "near_minimax_benchmark": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "retained_without_near_minimax_certificate": {
+     "count": 0,
+     "of": 800
+    },
+    "fit_failure_equal_allocation_fallback": {
+     "count": 0,
+     "of": 800
+    }
+   },
+   "class_attainability": {
+    "0.02": {
+     "attainable": 800
+    },
+    "0.05": {
+     "attainable": 800
+    },
+    "0.1": {
+     "attainable": 800
+    }
+   },
+   "plugin_state": {
+    "0.02": {
+     "completed": 800
+    },
+    "0.05": {
+     "completed": 800
+    },
+    "0.1": {
+     "completed": 800
+    }
+   },
+   "true_coefficient_in_fitted_union": {
+    "True": 639,
+    "False": 161
+   },
+   "descriptive_subsets_of_primary_contrast": {
+    "action_changed": {
+     "n": 0,
+     "estimate": "not estimable"
+    },
+    "action_unchanged": {
+     "n": 800,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "mc_se": 0.0,
+     "resamples_used": 2000
+    },
+    "by_plugin_state_at_primary_tau": {
+     "challenger": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "completed": {
+      "n": 800,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved_unsupported_component": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "invalid": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_plugin_audit": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_class_attainability_at_primary_tau": {
+     "attainable": {
+      "n": 800,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "unattainable": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_defined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_primary_record": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_true_coefficient_flag": {
+     "True": {
+      "n": 639,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "False": {
+      "n": 161,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "unknown": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_reached": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    }
+   },
+   "secondary_incumbents": {
+    "far_admitted": {
+     "true_regret": {
+      "n": 800,
+      "mean": 9.338993991929028e-05,
+      "ci95": [
+       8.859452398840212e-05,
+       9.813653598609724e-05
+      ],
+      "mc_se": 2.447687978810111e-06,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -6.344161120656213e-05,
+      "ci95": [
+       -6.776505181086354e-05,
+       -5.904451097444415e-05
+      ],
+      "mc_se": 2.2183402591136994e-06,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 6.344161120656213e-05,
+      "ci95": [
+       5.904451097444415e-05,
+       6.776505181086354e-05
+      ],
+      "mc_se": 2.2183402591136994e-06,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "completed": 800
+      },
+      "0.05": {
+       "completed": 800
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    },
+    "perturbed": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.011842688946602186,
+      "ci95": [
+       0.011786746146107724,
+       0.011900360674227365
+      ],
+      "mc_se": 2.95912720350835e-05,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.011812740617889457,
+      "ci95": [
+       -0.011870579607820494,
+       -0.01175668568179525
+      ],
+      "mc_se": 2.9569652922280862e-05,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.011812740617889457,
+      "ci95": [
+       0.01175668568179525,
+       0.011870579607820494
+      ],
+      "mc_se": 2.9569652922280862e-05,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "completed": 800
+      },
+      "0.05": {
+       "completed": 800
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    }
+   }
+  },
+  "xi0.8_prodA_oracle|rho=1.0": {
+   "denominators": {
+    "expected": 800,
+    "recorded": 800,
+    "evaluable_pairs": 800,
+    "missing_pairs": 0,
+    "objective_undefined": 0
+   },
+   "failure_causes": {
+    "stage_errors": {},
+    "fit_failed": 0,
+    "class_status": {
+     "ok": 800
+    },
+    "gap_status": {
+     "near_minimax": 800
+    },
+    "primary_incomplete": 0,
+    "quarantined_primary": 0,
+    "contradicted_by_secondary": 0,
+    "capsule_floor_certificate": {
+     "produced": 800
+    }
+   },
+   "selection_source": {
+    "near_minimax": 800
+   },
+   "primary_contrast_selected_minus_plugin_policy": {
+    "n": 800,
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "true_regret_selected": {
+    "n": 800,
+    "mean": 2.994832871272813e-05,
+    "ci95": [
+     2.7872072532356444e-05,
+     3.2091555190263115e-05
+    ],
+    "mc_se": 1.1070801796926154e-06,
+    "resamples_used": 2000
+   },
+   "true_regret_plugin_policy": {
+    "n": 800,
+    "mean": 2.994832871272813e-05,
+    "ci95": [
+     2.7872072532356444e-05,
+     3.2091555190263115e-05
+    ],
+    "mc_se": 1.1070801796926154e-06,
+    "resamples_used": 2000
+   },
+   "true_regret_equal_allocation": {
+    "n": 800,
+    "mean": 0.006911369329165008,
+    "ci95": [
+     0.006911369329165008,
+     0.006911369329165008
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "model_relative_upper_bound_change": {
+    "n": 800,
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "retention": {
+    "unconditional_selected_is_fitted_plugin": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "certified_near_minimax_and_plugin_retained": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "near_minimax_benchmark": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "retained_without_near_minimax_certificate": {
+     "count": 0,
+     "of": 800
+    },
+    "fit_failure_equal_allocation_fallback": {
+     "count": 0,
+     "of": 800
+    }
+   },
+   "class_attainability": {
+    "0.02": {
+     "attainable": 800
+    },
+    "0.05": {
+     "attainable": 800
+    },
+    "0.1": {
+     "attainable": 800
+    }
+   },
+   "plugin_state": {
+    "0.02": {
+     "completed": 800
+    },
+    "0.05": {
+     "completed": 800
+    },
+    "0.1": {
+     "completed": 800
+    }
+   },
+   "true_coefficient_in_fitted_union": {
+    "True": 773,
+    "False": 27
+   },
+   "descriptive_subsets_of_primary_contrast": {
+    "action_changed": {
+     "n": 0,
+     "estimate": "not estimable"
+    },
+    "action_unchanged": {
+     "n": 800,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "mc_se": 0.0,
+     "resamples_used": 2000
+    },
+    "by_plugin_state_at_primary_tau": {
+     "challenger": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "completed": {
+      "n": 800,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved_unsupported_component": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "invalid": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_plugin_audit": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_class_attainability_at_primary_tau": {
+     "attainable": {
+      "n": 800,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "unattainable": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_defined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_primary_record": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_true_coefficient_flag": {
+     "True": {
+      "n": 773,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "False": {
+      "n": 27,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "unknown": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_reached": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    }
+   },
+   "secondary_incumbents": {
+    "far_admitted": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.00015619085654242405,
+      "ci95": [
+       0.00014957176568837258,
+       0.00016276964789797602
+      ],
+      "mc_se": 3.3049271844240703e-06,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.0001262425278296959,
+      "ci95": [
+       -0.00013232969622846034,
+       -0.00011999087905061882
+      ],
+      "mc_se": 3.1366844734569513e-06,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.0001262425278296959,
+      "ci95": [
+       0.0001199908790506188,
+       0.00013232969622846034
+      ],
+      "mc_se": 3.1366844734569513e-06,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "completed": 800
+      },
+      "0.05": {
+       "completed": 800
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    },
+    "perturbed": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.011842688946602186,
+      "ci95": [
+       0.011786746146107724,
+       0.011900360674227365
+      ],
+      "mc_se": 2.95912720350835e-05,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.011812740617889457,
+      "ci95": [
+       -0.011870579607820494,
+       -0.01175668568179525
+      ],
+      "mc_se": 2.9569652922280862e-05,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.011812740617889457,
+      "ci95": [
+       0.01175668568179525,
+       0.011870579607820494
+      ],
+      "mc_se": 2.9569652922280862e-05,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "completed": 800
+      },
+      "0.05": {
+       "completed": 800
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    }
+   }
+  },
+  "xi0.8_prodA_oracle|rho=2.0": {
+   "denominators": {
+    "expected": 800,
+    "recorded": 800,
+    "evaluable_pairs": 800,
+    "missing_pairs": 0,
+    "objective_undefined": 0
+   },
+   "failure_causes": {
+    "stage_errors": {},
+    "fit_failed": 0,
+    "class_status": {
+     "ok": 800
+    },
+    "gap_status": {
+     "near_minimax": 800
+    },
+    "primary_incomplete": 0,
+    "quarantined_primary": 0,
+    "contradicted_by_secondary": 0,
+    "capsule_floor_certificate": {
+     "produced": 800
+    }
+   },
+   "selection_source": {
+    "near_minimax": 800
+   },
+   "primary_contrast_selected_minus_plugin_policy": {
+    "n": 800,
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "true_regret_selected": {
+    "n": 800,
+    "mean": 2.994832871272813e-05,
+    "ci95": [
+     2.7872072532356444e-05,
+     3.2091555190263115e-05
+    ],
+    "mc_se": 1.1070801796926154e-06,
+    "resamples_used": 2000
+   },
+   "true_regret_plugin_policy": {
+    "n": 800,
+    "mean": 2.994832871272813e-05,
+    "ci95": [
+     2.7872072532356444e-05,
+     3.2091555190263115e-05
+    ],
+    "mc_se": 1.1070801796926154e-06,
+    "resamples_used": 2000
+   },
+   "true_regret_equal_allocation": {
+    "n": 800,
+    "mean": 0.006911369329165008,
+    "ci95": [
+     0.006911369329165008,
+     0.006911369329165008
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "model_relative_upper_bound_change": {
+    "n": 800,
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "retention": {
+    "unconditional_selected_is_fitted_plugin": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "certified_near_minimax_and_plugin_retained": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "near_minimax_benchmark": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "retained_without_near_minimax_certificate": {
+     "count": 0,
+     "of": 800
+    },
+    "fit_failure_equal_allocation_fallback": {
+     "count": 0,
+     "of": 800
+    }
+   },
+   "class_attainability": {
+    "0.02": {
+     "attainable": 800
+    },
+    "0.05": {
+     "attainable": 800
+    },
+    "0.1": {
+     "attainable": 800
+    }
+   },
+   "plugin_state": {
+    "0.02": {
+     "completed": 800
+    },
+    "0.05": {
+     "completed": 800
+    },
+    "0.1": {
+     "completed": 800
+    }
+   },
+   "true_coefficient_in_fitted_union": {
+    "True": 799,
+    "False": 1
+   },
+   "descriptive_subsets_of_primary_contrast": {
+    "action_changed": {
+     "n": 0,
+     "estimate": "not estimable"
+    },
+    "action_unchanged": {
+     "n": 800,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "mc_se": 0.0,
+     "resamples_used": 2000
+    },
+    "by_plugin_state_at_primary_tau": {
+     "challenger": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "completed": {
+      "n": 800,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved_unsupported_component": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "invalid": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_plugin_audit": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_class_attainability_at_primary_tau": {
+     "attainable": {
+      "n": 800,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "unattainable": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_defined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_primary_record": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_true_coefficient_flag": {
+     "True": {
+      "n": 799,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "False": {
+      "n": 1,
+      "mean": 0.0
+     },
+     "unknown": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_reached": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    }
+   },
+   "secondary_incumbents": {
+    "far_admitted": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.0002786212652266631,
+      "ci95": [
+       0.00026948297096885326,
+       0.0002876490379680338
+      ],
+      "mc_se": 4.578665973033248e-06,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.000248672936513935,
+      "ci95": [
+       -0.0002573414981074175,
+       -0.00023987252250331175
+      ],
+      "mc_se": 4.458509119221636e-06,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.000248672936513935,
+      "ci95": [
+       0.00023987252250331175,
+       0.0002573414981074175
+      ],
+      "mc_se": 4.458509119221636e-06,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "completed": 800
+      },
+      "0.05": {
+       "completed": 800
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    },
+    "perturbed": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.011842688946602186,
+      "ci95": [
+       0.011786746146107724,
+       0.011900360674227365
+      ],
+      "mc_se": 2.95912720350835e-05,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.011812740617889457,
+      "ci95": [
+       -0.011870579607820494,
+       -0.01175668568179525
+      ],
+      "mc_se": 2.9569652922280862e-05,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.011812740617889457,
+      "ci95": [
+       0.01175668568179525,
+       0.011870579607820494
+      ],
+      "mc_se": 2.9569652922280862e-05,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "completed": 800
+      },
+      "0.05": {
+       "completed": 800
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    }
+   }
+  },
+  "xi0.8_prodB_hidden|rho=0.5": {
+   "denominators": {
+    "expected": 800,
+    "recorded": 800,
+    "evaluable_pairs": 800,
+    "missing_pairs": 0,
+    "objective_undefined": 0
+   },
+   "failure_causes": {
+    "stage_errors": {},
+    "fit_failed": 0,
+    "class_status": {
+     "ok": 800
+    },
+    "gap_status": {
+     "near_minimax": 800
+    },
+    "primary_incomplete": 0,
+    "quarantined_primary": 0,
+    "contradicted_by_secondary": 0,
+    "capsule_floor_certificate": {
+     "produced": 800
+    }
+   },
+   "selection_source": {
+    "near_minimax": 800
+   },
+   "primary_contrast_selected_minus_plugin_policy": {
+    "n": 800,
+    "mean": 0.0005214892507363657,
+    "ci95": [
+     0.00010483490476760641,
+     0.0009301348754081193
+    ],
+    "mc_se": 0.000208735930084616,
+    "resamples_used": 2000
+   },
+   "true_regret_selected": {
+    "n": 800,
+    "mean": 0.044052241777800406,
+    "ci95": [
+     0.04318780828991238,
+     0.04489872652599518
+    ],
+    "mc_se": 0.0004244008262423561,
+    "resamples_used": 2000
+   },
+   "true_regret_plugin_policy": {
+    "n": 800,
+    "mean": 0.043530752527064044,
+    "ci95": [
+     0.042771910867369894,
+     0.04428268017183359
+    ],
+    "mc_se": 0.0003757011390137119,
+    "resamples_used": 2000
+   },
+   "true_regret_equal_allocation": {
+    "n": 800,
+    "mean": 0.10552417153957422,
+    "ci95": [
+     0.10552417153957422,
+     0.10552417153957422
+    ],
+    "mc_se": 1.4728825194429938e-18,
+    "resamples_used": 2000
+   },
+   "model_relative_upper_bound_change": {
+    "n": 800,
+    "mean": -0.0024685001373291014,
+    "ci95": [
+     -0.002663224697113037,
+     -0.00225699782371521
+    ],
+    "mc_se": 0.00010265313949535728,
+    "resamples_used": 2000
+   },
+   "retention": {
+    "unconditional_selected_is_fitted_plugin": {
+     "count": 380,
+     "of": 800,
+     "share": 0.475
+    },
+    "certified_near_minimax_and_plugin_retained": {
+     "count": 380,
+     "of": 800,
+     "share": 0.475
+    },
+    "near_minimax_benchmark": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "retained_without_near_minimax_certificate": {
+     "count": 0,
+     "of": 800
+    },
+    "fit_failure_equal_allocation_fallback": {
+     "count": 0,
+     "of": 800
+    }
+   },
+   "class_attainability": {
+    "0.02": {
+     "attainable": 800
+    },
+    "0.05": {
+     "attainable": 800
+    },
+    "0.1": {
+     "attainable": 800
+    }
+   },
+   "plugin_state": {
+    "0.02": {
+     "completed": 789,
+     "challenger": 11
+    },
+    "0.05": {
+     "completed": 800
+    },
+    "0.1": {
+     "completed": 800
+    }
+   },
+   "true_coefficient_in_fitted_union": {
+    "False": 800
+   },
+   "descriptive_subsets_of_primary_contrast": {
+    "action_changed": {
+     "n": 420,
+     "mean": 0.0009933128585454584,
+     "ci95": [
+      0.00020065283146022871,
+      0.001770707944967599
+     ],
+     "mc_se": 0.000396409210544325,
+     "resamples_used": 2000
+    },
+    "action_unchanged": {
+     "n": 380,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "mc_se": 0.0,
+     "resamples_used": 2000
+    },
+    "by_plugin_state_at_primary_tau": {
+     "challenger": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "completed": {
+      "n": 800,
+      "mean": 0.0005214892507363657,
+      "ci95": [
+       0.00010483490476760641,
+       0.0009301348754081193
+      ],
+      "mc_se": 0.000208735930084616,
+      "resamples_used": 2000
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved_unsupported_component": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "invalid": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_plugin_audit": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_class_attainability_at_primary_tau": {
+     "attainable": {
+      "n": 800,
+      "mean": 0.0005214892507363657,
+      "ci95": [
+       0.00010483490476760641,
+       0.0009301348754081193
+      ],
+      "mc_se": 0.000208735930084616,
+      "resamples_used": 2000
+     },
+     "unattainable": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_defined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_primary_record": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_true_coefficient_flag": {
+     "True": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "False": {
+      "n": 800,
+      "mean": 0.0005214892507363657,
+      "ci95": [
+       0.00010483490476760641,
+       0.0009301348754081193
+      ],
+      "mc_se": 0.000208735930084616,
+      "resamples_used": 2000
+     },
+     "unknown": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_reached": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    }
+   },
+   "secondary_incumbents": {
+    "far_admitted": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.04861215262309058,
+      "ci95": [
+       0.04692013226319848,
+       0.050085357561232044
+      ],
+      "mc_se": 0.0008075955192061758,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.004559910845290172,
+      "ci95": [
+       -0.00573709394946265,
+       -0.003328479005682543
+      ],
+      "mc_se": 0.0006248864646597336,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.005081400096026538,
+      "ci95": [
+       0.0035598669356238914,
+       0.006473484905484652
+      ],
+      "mc_se": 0.0007264905532377275,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "completed": 710,
+       "challenger": 89,
+       "unresolved": 1
+      },
+      "0.05": {
+       "completed": 799,
+       "challenger": 1
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    },
+    "perturbed": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.09394048883631718,
+      "ci95": [
+       0.0928537930972741,
+       0.09500541730237415
+      ],
+      "mc_se": 0.000535511390580535,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.04988824705851678,
+      "ci95": [
+       -0.05049339678023167,
+       -0.04927803835080799
+      ],
+      "mc_se": 0.00031367970739259196,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.05040973630925314,
+      "ci95": [
+       0.049948980997418735,
+       0.05088347387186488
+      ],
+      "mc_se": 0.00023220133372173942,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "challenger": 786,
+       "completed": 12,
+       "unresolved": 2
+      },
+      "0.05": {
+       "completed": 790,
+       "challenger": 10
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    }
+   }
+  },
+  "xi0.8_prodB_hidden|rho=1.0": {
+   "denominators": {
+    "expected": 800,
+    "recorded": 800,
+    "evaluable_pairs": 800,
+    "missing_pairs": 0,
+    "objective_undefined": 0
+   },
+   "failure_causes": {
+    "stage_errors": {},
+    "fit_failed": 0,
+    "class_status": {
+     "ok": 800
+    },
+    "gap_status": {
+     "near_minimax": 800
+    },
+    "primary_incomplete": 0,
+    "quarantined_primary": 0,
+    "contradicted_by_secondary": 0,
+    "capsule_floor_certificate": {
+     "produced": 800
+    }
+   },
+   "selection_source": {
+    "near_minimax": 800
+   },
+   "primary_contrast_selected_minus_plugin_policy": {
+    "n": 800,
+    "mean": 0.000623595591013918,
+    "ci95": [
+     0.0001557525123834143,
+     0.0010835065205875888
+    ],
+    "mc_se": 0.00023358970548761706,
+    "resamples_used": 2000
+   },
+   "true_regret_selected": {
+    "n": 800,
+    "mean": 0.04415434811807795,
+    "ci95": [
+     0.0432684644858064,
+     0.04502335582602394
+    ],
+    "mc_se": 0.0004368818835287775,
+    "resamples_used": 2000
+   },
+   "true_regret_plugin_policy": {
+    "n": 800,
+    "mean": 0.043530752527064044,
+    "ci95": [
+     0.042771910867369894,
+     0.04428268017183359
+    ],
+    "mc_se": 0.0003757011390137119,
+    "resamples_used": 2000
+   },
+   "true_regret_equal_allocation": {
+    "n": 800,
+    "mean": 0.10552417153957422,
+    "ci95": [
+     0.10552417153957422,
+     0.10552417153957422
+    ],
+    "mc_se": 1.4728825194429938e-18,
+    "resamples_used": 2000
+   },
+   "model_relative_upper_bound_change": {
+    "n": 800,
+    "mean": -0.0035182857513427735,
+    "ci95": [
+     -0.003747195482254028,
+     -0.003276899337768555
+    ],
+    "mc_se": 0.0001211984494231415,
+    "resamples_used": 2000
+   },
+   "retention": {
+    "unconditional_selected_is_fitted_plugin": {
+     "count": 272,
+     "of": 800,
+     "share": 0.34
+    },
+    "certified_near_minimax_and_plugin_retained": {
+     "count": 272,
+     "of": 800,
+     "share": 0.34
+    },
+    "near_minimax_benchmark": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "retained_without_near_minimax_certificate": {
+     "count": 0,
+     "of": 800
+    },
+    "fit_failure_equal_allocation_fallback": {
+     "count": 0,
+     "of": 800
+    }
+   },
+   "class_attainability": {
+    "0.02": {
+     "attainable": 800
+    },
+    "0.05": {
+     "attainable": 800
+    },
+    "0.1": {
+     "attainable": 800
+    }
+   },
+   "plugin_state": {
+    "0.02": {
+     "completed": 765,
+     "challenger": 34,
+     "unresolved": 1
+    },
+    "0.05": {
+     "completed": 800
+    },
+    "0.1": {
+     "completed": 800
+    }
+   },
+   "true_coefficient_in_fitted_union": {
+    "False": 800
+   },
+   "descriptive_subsets_of_primary_contrast": {
+    "action_changed": {
+     "n": 528,
+     "mean": 0.0009448418045665425,
+     "ci95": [
+      0.0002374759460613365,
+      0.001649905976553953
+     ],
+     "mc_se": 0.00035322360546673816,
+     "resamples_used": 2000
+    },
+    "action_unchanged": {
+     "n": 272,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "mc_se": 0.0,
+     "resamples_used": 2000
+    },
+    "by_plugin_state_at_primary_tau": {
+     "challenger": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "completed": {
+      "n": 800,
+      "mean": 0.000623595591013918,
+      "ci95": [
+       0.0001557525123834143,
+       0.0010835065205875888
+      ],
+      "mc_se": 0.00023358970548761706,
+      "resamples_used": 2000
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved_unsupported_component": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "invalid": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_plugin_audit": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_class_attainability_at_primary_tau": {
+     "attainable": {
+      "n": 800,
+      "mean": 0.000623595591013918,
+      "ci95": [
+       0.0001557525123834143,
+       0.0010835065205875888
+      ],
+      "mc_se": 0.00023358970548761706,
+      "resamples_used": 2000
+     },
+     "unattainable": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_defined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_primary_record": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_true_coefficient_flag": {
+     "True": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "False": {
+      "n": 800,
+      "mean": 0.000623595591013918,
+      "ci95": [
+       0.0001557525123834143,
+       0.0010835065205875888
+      ],
+      "mc_se": 0.00023358970548761706,
+      "resamples_used": 2000
+     },
+     "unknown": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_reached": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    }
+   },
+   "secondary_incumbents": {
+    "far_admitted": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.050631743659671324,
+      "ci95": [
+       0.048627977827214654,
+       0.05241912910450797
+      ],
+      "mc_se": 0.0009758553679078105,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.006477395541593356,
+      "ci95": [
+       -0.00804705746293568,
+       -0.004886342199812222
+      ],
+      "mc_se": 0.0008076281021841094,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.0071009911326072725,
+      "ci95": [
+       0.005264325474511476,
+       0.008846560828004384
+      ],
+      "mc_se": 0.0009113835205826008,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "challenger": 400,
+       "completed": 396,
+       "unresolved": 4
+      },
+      "0.05": {
+       "completed": 794,
+       "challenger": 6
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    },
+    "perturbed": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.09394048883631718,
+      "ci95": [
+       0.0928537930972741,
+       0.09500541730237415
+      ],
+      "mc_se": 0.000535511390580535,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.049786140718239225,
+      "ci95": [
+       -0.05041348818888024,
+       -0.04914981477619837
+      ],
+      "mc_se": 0.00032631204063744836,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.05040973630925314,
+      "ci95": [
+       0.049948980997418735,
+       0.05088347387186488
+      ],
+      "mc_se": 0.00023220133372173942,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "challenger": 800
+      },
+      "0.05": {
+       "completed": 758,
+       "challenger": 42
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    }
+   }
+  },
+  "xi0.8_prodB_hidden|rho=2.0": {
+   "denominators": {
+    "expected": 800,
+    "recorded": 800,
+    "evaluable_pairs": 800,
+    "missing_pairs": 0,
+    "objective_undefined": 0
+   },
+   "failure_causes": {
+    "stage_errors": {},
+    "fit_failed": 0,
+    "class_status": {
+     "ok": 800
+    },
+    "gap_status": {
+     "near_minimax": 800
+    },
+    "primary_incomplete": 0,
+    "quarantined_primary": 0,
+    "contradicted_by_secondary": 0,
+    "capsule_floor_certificate": {
+     "produced": 800
+    }
+   },
+   "selection_source": {
+    "near_minimax": 800
+   },
+   "primary_contrast_selected_minus_plugin_policy": {
+    "n": 800,
+    "mean": 0.0005914603203904709,
+    "ci95": [
+     8.253239871460195e-05,
+     0.0011058253493332077
+    ],
+    "mc_se": 0.00026075831757730694,
+    "resamples_used": 2000
+   },
+   "true_regret_selected": {
+    "n": 800,
+    "mean": 0.04412221284745451,
+    "ci95": [
+     0.04320383974083947,
+     0.045044584572201875
+    ],
+    "mc_se": 0.00045640267701707956,
+    "resamples_used": 2000
+   },
+   "true_regret_plugin_policy": {
+    "n": 800,
+    "mean": 0.043530752527064044,
+    "ci95": [
+     0.042771910867369894,
+     0.04428268017183359
+    ],
+    "mc_se": 0.0003757011390137119,
+    "resamples_used": 2000
+   },
+   "true_regret_equal_allocation": {
+    "n": 800,
+    "mean": 0.10552417153957422,
+    "ci95": [
+     0.10552417153957422,
+     0.10552417153957422
+    ],
+    "mc_se": 1.4728825194429938e-18,
+    "resamples_used": 2000
+   },
+   "model_relative_upper_bound_change": {
+    "n": 800,
+    "mean": -0.005058126449584961,
+    "ci95": [
+     -0.005341808080673218,
+     -0.004760156631469727
+    ],
+    "mc_se": 0.00014878988260791379,
+    "resamples_used": 2000
+   },
+   "retention": {
+    "unconditional_selected_is_fitted_plugin": {
+     "count": 167,
+     "of": 800,
+     "share": 0.20875
+    },
+    "certified_near_minimax_and_plugin_retained": {
+     "count": 167,
+     "of": 800,
+     "share": 0.20875
+    },
+    "near_minimax_benchmark": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "retained_without_near_minimax_certificate": {
+     "count": 0,
+     "of": 800
+    },
+    "fit_failure_equal_allocation_fallback": {
+     "count": 0,
+     "of": 800
+    }
+   },
+   "class_attainability": {
+    "0.02": {
+     "attainable": 790,
+     "unattainable": 5,
+     "unresolved": 5
+    },
+    "0.05": {
+     "attainable": 800
+    },
+    "0.1": {
+     "attainable": 800
+    }
+   },
+   "plugin_state": {
+    "0.02": {
+     "completed": 596,
+     "challenger": 203,
+     "unresolved": 1
+    },
+    "0.05": {
+     "completed": 799,
+     "challenger": 1
+    },
+    "0.1": {
+     "completed": 800
+    }
+   },
+   "true_coefficient_in_fitted_union": {
+    "False": 800
+   },
+   "descriptive_subsets_of_primary_contrast": {
+    "action_changed": {
+     "n": 633,
+     "mean": 0.0007475011948062822,
+     "ci95": [
+      0.00010527567089468308,
+      0.0014075246686035367
+     ],
+     "mc_se": 0.00032932671114578366,
+     "resamples_used": 2000
+    },
+    "action_unchanged": {
+     "n": 167,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "mc_se": 0.0,
+     "resamples_used": 2000
+    },
+    "by_plugin_state_at_primary_tau": {
+     "challenger": {
+      "n": 1,
+      "mean": -0.02359429879155497
+     },
+     "completed": {
+      "n": 799,
+      "mean": 0.0006217303568259471,
+      "ci95": [
+       0.0001150108906549552,
+       0.0011365747786951797
+      ],
+      "mc_se": 0.00025931976772853156,
+      "resamples_used": 2000
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved_unsupported_component": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "invalid": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_plugin_audit": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_class_attainability_at_primary_tau": {
+     "attainable": {
+      "n": 800,
+      "mean": 0.0005914603203904709,
+      "ci95": [
+       8.253239871460195e-05,
+       0.0011058253493332077
+      ],
+      "mc_se": 0.00026075831757730694,
+      "resamples_used": 2000
+     },
+     "unattainable": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_defined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_primary_record": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_true_coefficient_flag": {
+     "True": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "False": {
+      "n": 800,
+      "mean": 0.0005914603203904709,
+      "ci95": [
+       8.253239871460195e-05,
+       0.0011058253493332077
+      ],
+      "mc_se": 0.00026075831757730694,
+      "resamples_used": 2000
+     },
+     "unknown": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_reached": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    }
+   },
+   "secondary_incumbents": {
+    "far_admitted": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.05394806621679431,
+      "ci95": [
+       0.05144524447700544,
+       0.0562088792240748
+      ],
+      "mc_se": 0.0012322789992879348,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.009825853369339785,
+      "ci95": [
+       -0.011920397342679986,
+       -0.007745778857182792
+      ],
+      "mc_se": 0.0010774676998690843,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.010417313689730257,
+      "ci95": [
+       0.008134939639549345,
+       0.012689892440322682
+      ],
+      "mc_se": 0.0011809180484528413,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "challenger": 791,
+       "completed": 9
+      },
+      "0.05": {
+       "completed": 669,
+       "challenger": 130,
+       "unresolved": 1
+      },
+      "0.1": {
+       "completed": 798,
+       "challenger": 2
+      }
+     }
+    },
+    "perturbed": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.09394048883631718,
+      "ci95": [
+       0.0928537930972741,
+       0.09500541730237415
+      ],
+      "mc_se": 0.000535511390580535,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.04981827598886267,
+      "ci95": [
+       -0.050475040767879474,
+       -0.049142130778419967
+      ],
+      "mc_se": 0.00034276007683925843,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.05040973630925314,
+      "ci95": [
+       0.049948980997418735,
+       0.05088347387186488
+      ],
+      "mc_se": 0.00023220133372173942,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "challenger": 800
+      },
+      "0.05": {
+       "completed": 634,
+       "challenger": 165,
+       "unresolved": 1
+      },
+      "0.1": {
+       "completed": 799,
+       "challenger": 1
+      }
+     }
+    }
+   }
+  },
+  "xi0.8_prodB_oracle|rho=0.5": {
+   "denominators": {
+    "expected": 800,
+    "recorded": 800,
+    "evaluable_pairs": 800,
+    "missing_pairs": 0,
+    "objective_undefined": 0
+   },
+   "failure_causes": {
+    "stage_errors": {},
+    "fit_failed": 0,
+    "class_status": {
+     "ok": 800
+    },
+    "gap_status": {
+     "near_minimax": 800
+    },
+    "primary_incomplete": 0,
+    "quarantined_primary": 0,
+    "contradicted_by_secondary": 0,
+    "capsule_floor_certificate": {
+     "produced": 800
+    }
+   },
+   "selection_source": {
+    "near_minimax": 800
+   },
+   "primary_contrast_selected_minus_plugin_policy": {
+    "n": 800,
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "true_regret_selected": {
+    "n": 800,
+    "mean": 3.505992325358586e-05,
+    "ci95": [
+     3.2468630618194994e-05,
+     3.7744898937595345e-05
+    ],
+    "mc_se": 1.386037537860195e-06,
+    "resamples_used": 2000
+   },
+   "true_regret_plugin_policy": {
+    "n": 800,
+    "mean": 3.505992325358586e-05,
+    "ci95": [
+     3.2468630618194994e-05,
+     3.7744898937595345e-05
+    ],
+    "mc_se": 1.386037537860195e-06,
+    "resamples_used": 2000
+   },
+   "true_regret_equal_allocation": {
+    "n": 800,
+    "mean": 0.10552417153957422,
+    "ci95": [
+     0.10552417153957422,
+     0.10552417153957422
+    ],
+    "mc_se": 1.4728825194429938e-18,
+    "resamples_used": 2000
+   },
+   "model_relative_upper_bound_change": {
+    "n": 800,
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "retention": {
+    "unconditional_selected_is_fitted_plugin": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "certified_near_minimax_and_plugin_retained": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "near_minimax_benchmark": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "retained_without_near_minimax_certificate": {
+     "count": 0,
+     "of": 800
+    },
+    "fit_failure_equal_allocation_fallback": {
+     "count": 0,
+     "of": 800
+    }
+   },
+   "class_attainability": {
+    "0.02": {
+     "attainable": 800
+    },
+    "0.05": {
+     "attainable": 800
+    },
+    "0.1": {
+     "attainable": 800
+    }
+   },
+   "plugin_state": {
+    "0.02": {
+     "completed": 800
+    },
+    "0.05": {
+     "completed": 800
+    },
+    "0.1": {
+     "completed": 800
+    }
+   },
+   "true_coefficient_in_fitted_union": {
+    "True": 639,
+    "False": 161
+   },
+   "descriptive_subsets_of_primary_contrast": {
+    "action_changed": {
+     "n": 0,
+     "estimate": "not estimable"
+    },
+    "action_unchanged": {
+     "n": 800,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "mc_se": 0.0,
+     "resamples_used": 2000
+    },
+    "by_plugin_state_at_primary_tau": {
+     "challenger": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "completed": {
+      "n": 800,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved_unsupported_component": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "invalid": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_plugin_audit": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_class_attainability_at_primary_tau": {
+     "attainable": {
+      "n": 800,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "unattainable": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_defined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_primary_record": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_true_coefficient_flag": {
+     "True": {
+      "n": 639,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "False": {
+      "n": 161,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "unknown": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_reached": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    }
+   },
+   "secondary_incumbents": {
+    "far_admitted": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.00012653188388841508,
+      "ci95": [
+       0.00011968037161245487,
+       0.00013341939088871014
+      ],
+      "mc_se": 3.5796038024787096e-06,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -9.14719606348292e-05,
+      "ci95": [
+       -9.810649189280563e-05,
+       -8.492834240823157e-05
+      ],
+      "mc_se": 3.2991296366826262e-06,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 9.14719606348292e-05,
+      "ci95": [
+       8.492834240823157e-05,
+       9.810649189280562e-05
+      ],
+      "mc_se": 3.2991296366826262e-06,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "completed": 800
+      },
+      "0.05": {
+       "completed": 800
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    },
+    "perturbed": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.013354597525018351,
+      "ci95": [
+       0.013294557506214869,
+       0.01341495599774655
+      ],
+      "mc_se": 3.179376216603884e-05,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.013319537601764764,
+      "ci95": [
+       -0.013379729458354039,
+       -0.013258657332401117
+      ],
+      "mc_se": 3.1849709106312724e-05,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.013319537601764764,
+      "ci95": [
+       0.013258657332401117,
+       0.013379729458354039
+      ],
+      "mc_se": 3.1849709106312724e-05,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "completed": 800
+      },
+      "0.05": {
+       "completed": 800
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    }
+   }
+  },
+  "xi0.8_prodB_oracle|rho=1.0": {
+   "denominators": {
+    "expected": 800,
+    "recorded": 800,
+    "evaluable_pairs": 800,
+    "missing_pairs": 0,
+    "objective_undefined": 0
+   },
+   "failure_causes": {
+    "stage_errors": {},
+    "fit_failed": 0,
+    "class_status": {
+     "ok": 800
+    },
+    "gap_status": {
+     "near_minimax": 800
+    },
+    "primary_incomplete": 0,
+    "quarantined_primary": 0,
+    "contradicted_by_secondary": 0,
+    "capsule_floor_certificate": {
+     "produced": 800
+    }
+   },
+   "selection_source": {
+    "near_minimax": 800
+   },
+   "primary_contrast_selected_minus_plugin_policy": {
+    "n": 800,
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "true_regret_selected": {
+    "n": 800,
+    "mean": 3.505992325358586e-05,
+    "ci95": [
+     3.2468630618194994e-05,
+     3.7744898937595345e-05
+    ],
+    "mc_se": 1.386037537860195e-06,
+    "resamples_used": 2000
+   },
+   "true_regret_plugin_policy": {
+    "n": 800,
+    "mean": 3.505992325358586e-05,
+    "ci95": [
+     3.2468630618194994e-05,
+     3.7744898937595345e-05
+    ],
+    "mc_se": 1.386037537860195e-06,
+    "resamples_used": 2000
+   },
+   "true_regret_equal_allocation": {
+    "n": 800,
+    "mean": 0.10552417153957422,
+    "ci95": [
+     0.10552417153957422,
+     0.10552417153957422
+    ],
+    "mc_se": 1.4728825194429938e-18,
+    "resamples_used": 2000
+   },
+   "model_relative_upper_bound_change": {
+    "n": 800,
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "retention": {
+    "unconditional_selected_is_fitted_plugin": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "certified_near_minimax_and_plugin_retained": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "near_minimax_benchmark": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "retained_without_near_minimax_certificate": {
+     "count": 0,
+     "of": 800
+    },
+    "fit_failure_equal_allocation_fallback": {
+     "count": 0,
+     "of": 800
+    }
+   },
+   "class_attainability": {
+    "0.02": {
+     "attainable": 800
+    },
+    "0.05": {
+     "attainable": 800
+    },
+    "0.1": {
+     "attainable": 800
+    }
+   },
+   "plugin_state": {
+    "0.02": {
+     "completed": 800
+    },
+    "0.05": {
+     "completed": 800
+    },
+    "0.1": {
+     "completed": 800
+    }
+   },
+   "true_coefficient_in_fitted_union": {
+    "True": 773,
+    "False": 27
+   },
+   "descriptive_subsets_of_primary_contrast": {
+    "action_changed": {
+     "n": 0,
+     "estimate": "not estimable"
+    },
+    "action_unchanged": {
+     "n": 800,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "mc_se": 0.0,
+     "resamples_used": 2000
+    },
+    "by_plugin_state_at_primary_tau": {
+     "challenger": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "completed": {
+      "n": 800,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved_unsupported_component": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "invalid": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_plugin_audit": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_class_attainability_at_primary_tau": {
+     "attainable": {
+      "n": 800,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "unattainable": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_defined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_primary_record": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_true_coefficient_flag": {
+     "True": {
+      "n": 773,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "False": {
+      "n": 27,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "unknown": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_reached": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    }
+   },
+   "secondary_incumbents": {
+    "far_admitted": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.0002119966764167055,
+      "ci95": [
+       0.00020234153168817762,
+       0.00022165609608424674
+      ],
+      "mc_se": 4.9809708786901166e-06,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.00017693675316311964,
+      "ci95": [
+       -0.0001863298133960848,
+       -0.00016740179698357787
+      ],
+      "mc_se": 4.775077606767771e-06,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.00017693675316311964,
+      "ci95": [
+       0.00016740179698357787,
+       0.0001863298133960848
+      ],
+      "mc_se": 4.775077606767771e-06,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "completed": 800
+      },
+      "0.05": {
+       "completed": 800
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    },
+    "perturbed": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.013354597525018351,
+      "ci95": [
+       0.013294557506214869,
+       0.01341495599774655
+      ],
+      "mc_se": 3.179376216603884e-05,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.013319537601764764,
+      "ci95": [
+       -0.013379729458354039,
+       -0.013258657332401117
+      ],
+      "mc_se": 3.1849709106312724e-05,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.013319537601764764,
+      "ci95": [
+       0.013258657332401117,
+       0.013379729458354039
+      ],
+      "mc_se": 3.1849709106312724e-05,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "completed": 800
+      },
+      "0.05": {
+       "completed": 800
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    }
+   }
+  },
+  "xi0.8_prodB_oracle|rho=2.0": {
+   "denominators": {
+    "expected": 800,
+    "recorded": 800,
+    "evaluable_pairs": 800,
+    "missing_pairs": 0,
+    "objective_undefined": 0
+   },
+   "failure_causes": {
+    "stage_errors": {},
+    "fit_failed": 0,
+    "class_status": {
+     "ok": 800
+    },
+    "gap_status": {
+     "near_minimax": 800
+    },
+    "primary_incomplete": 0,
+    "quarantined_primary": 0,
+    "contradicted_by_secondary": 0,
+    "capsule_floor_certificate": {
+     "produced": 800
+    }
+   },
+   "selection_source": {
+    "near_minimax": 800
+   },
+   "primary_contrast_selected_minus_plugin_policy": {
+    "n": 800,
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "true_regret_selected": {
+    "n": 800,
+    "mean": 3.505992325358586e-05,
+    "ci95": [
+     3.2468630618194994e-05,
+     3.7744898937595345e-05
+    ],
+    "mc_se": 1.386037537860195e-06,
+    "resamples_used": 2000
+   },
+   "true_regret_plugin_policy": {
+    "n": 800,
+    "mean": 3.505992325358586e-05,
+    "ci95": [
+     3.2468630618194994e-05,
+     3.7744898937595345e-05
+    ],
+    "mc_se": 1.386037537860195e-06,
+    "resamples_used": 2000
+   },
+   "true_regret_equal_allocation": {
+    "n": 800,
+    "mean": 0.10552417153957422,
+    "ci95": [
+     0.10552417153957422,
+     0.10552417153957422
+    ],
+    "mc_se": 1.4728825194429938e-18,
+    "resamples_used": 2000
+   },
+   "model_relative_upper_bound_change": {
+    "n": 800,
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mc_se": 0.0,
+    "resamples_used": 2000
+   },
+   "retention": {
+    "unconditional_selected_is_fitted_plugin": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "certified_near_minimax_and_plugin_retained": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "near_minimax_benchmark": {
+     "count": 800,
+     "of": 800,
+     "share": 1.0
+    },
+    "retained_without_near_minimax_certificate": {
+     "count": 0,
+     "of": 800
+    },
+    "fit_failure_equal_allocation_fallback": {
+     "count": 0,
+     "of": 800
+    }
+   },
+   "class_attainability": {
+    "0.02": {
+     "attainable": 800
+    },
+    "0.05": {
+     "attainable": 800
+    },
+    "0.1": {
+     "attainable": 800
+    }
+   },
+   "plugin_state": {
+    "0.02": {
+     "completed": 800
+    },
+    "0.05": {
+     "completed": 800
+    },
+    "0.1": {
+     "completed": 800
+    }
+   },
+   "true_coefficient_in_fitted_union": {
+    "True": 799,
+    "False": 1
+   },
+   "descriptive_subsets_of_primary_contrast": {
+    "action_changed": {
+     "n": 0,
+     "estimate": "not estimable"
+    },
+    "action_unchanged": {
+     "n": 800,
+     "mean": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "mc_se": 0.0,
+     "resamples_used": 2000
+    },
+    "by_plugin_state_at_primary_tau": {
+     "challenger": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "completed": {
+      "n": 800,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved_unsupported_component": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "invalid": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_plugin_audit": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_class_attainability_at_primary_tau": {
+     "attainable": {
+      "n": 800,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "unattainable": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "unresolved": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "quarantined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_defined": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "no_primary_record": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    },
+    "by_true_coefficient_flag": {
+     "True": {
+      "n": 799,
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mc_se": 0.0,
+      "resamples_used": 2000
+     },
+     "False": {
+      "n": 1,
+      "mean": 0.0
+     },
+     "unknown": {
+      "n": 0,
+      "estimate": "not estimable"
+     },
+     "not_reached": {
+      "n": 0,
+      "estimate": "not estimable"
+     }
+    }
+   },
+   "secondary_incumbents": {
+    "far_admitted": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.00038155487248782183,
+      "ci95": [
+       0.0003674351020792333,
+       0.00039573512625245346
+      ],
+      "mc_se": 7.344328695957294e-06,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.00034649494923423595,
+      "ci95": [
+       -0.00036064139810309273,
+       -0.00033233363831159936
+      ],
+      "mc_se": 7.179343407341198e-06,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.00034649494923423595,
+      "ci95": [
+       0.00033233363831159936,
+       0.00036064139810309273
+      ],
+      "mc_se": 7.179343407341198e-06,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "completed": 800
+      },
+      "0.05": {
+       "completed": 800
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    },
+    "perturbed": {
+     "true_regret": {
+      "n": 800,
+      "mean": 0.013354597525018351,
+      "ci95": [
+       0.013294557506214869,
+       0.01341495599774655
+      ],
+      "mc_se": 3.179376216603884e-05,
+      "resamples_used": 2000
+     },
+     "selected_minus_incumbent": {
+      "n": 800,
+      "mean": -0.013319537601764764,
+      "ci95": [
+       -0.013379729458354039,
+       -0.013258657332401117
+      ],
+      "mc_se": 3.1849709106312724e-05,
+      "resamples_used": 2000
+     },
+     "incumbent_minus_plugin_policy": {
+      "n": 800,
+      "mean": 0.013319537601764764,
+      "ci95": [
+       0.013258657332401117,
+       0.013379729458354039
+      ],
+      "mc_se": 3.1849709106312724e-05,
+      "resamples_used": 2000
+     },
+     "audited": 800,
+     "state": {
+      "0.02": {
+       "completed": 800
+      },
+      "0.05": {
+       "completed": 800
+      },
+      "0.1": {
+       "completed": 800
+      }
+     }
+    }
+   }
+  }
+ }
+}

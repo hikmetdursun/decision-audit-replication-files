@@ -1,0 +1,41 @@
+{
+ "description": "Values saved by the simulation run for this block. The class lower bound exceeds the 5% tolerance, while no admitted bootstrap refit does: one of the 101 flagged budgets that the refits miss.",
+ "selected_specification": "trend",
+ "recommended_budget": [
+  190.1657960267816,
+  139.79927541323974,
+  170.03492855997865
+ ],
+ "per_specification": {
+  "FE": {
+   "lower": 0.05408678883237894,
+   "upper": 0.05419158935546875
+  },
+  "trend": {
+   "lower": 0.026256986796514892,
+   "upper": 0.02634429931640625
+  },
+  "harm1": {
+   "lower": 0.041037056368416924,
+   "upper": 0.04109954833984375
+  },
+  "harm2": {
+   "lower": 0.04447218984500534,
+   "upper": 0.04453277587890625
+  },
+  "harm3": {
+   "lower": 0.047481341292084145,
+   "upper": 0.04754638671875
+  },
+  "quadratic": {
+   "lower": 0.047921699563920006,
+   "upper": 0.04798126220703125
+  }
+ },
+ "class_lower": 0.05408678883237894,
+ "class_upper": 0.05419158935546875,
+ "flagged": true,
+ "admitted_refits": 411,
+ "admitted_refit_max_regret": 0.04315215973028338,
+ "missed_by_admitted_refits": true
+}

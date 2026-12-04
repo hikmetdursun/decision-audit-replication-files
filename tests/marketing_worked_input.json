@@ -1,0 +1,9 @@
+{
+ "description": "One block of the marketing simulation: cell, block number and the two seeds that regenerate it.",
+ "cell": "xi0.2_prodA_hidden",
+ "block": 107,
+ "data_seed": 1855833920,
+ "bootstrap_seed": 2667952345,
+ "refits": 100,
+ "tolerance": 0.05
+}
